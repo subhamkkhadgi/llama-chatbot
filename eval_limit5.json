@@ -1,0 +1,2054 @@
+{
+  "config": {
+    "confidence_threshold": 0.55,
+    "retrieval_min_score": 0.3,
+    "retrieval_max_documents": 1
+  },
+  "modes": {
+    "reranker": {
+      "entries": [
+        {
+          "id": "ds_srs_purpose",
+          "category": "document_specific",
+          "question": "According to the SRS document by team IRIS, what is the system about?",
+          "follow_up": null,
+          "ambiguous": false,
+          "out_of_topic": false,
+          "expected_document": "SRS document by team IRIS.pdf",
+          "retrieval_query": "According to the SRS document by team IRIS, what is the system about?",
+          "router": {
+            "router_routed": true,
+            "router_confidence": 4.0,
+            "router_scope_filenames": [
+              "SRS document by team IRIS.pdf"
+            ]
+          },
+          "retrieved_documents": [
+            "SRS document by team IRIS.pdf"
+          ],
+          "chunks": [
+            {
+              "filename": "SRS document by team IRIS.pdf",
+              "document_id": "3df9a707344c4187a9df0a4fb9c76d1d",
+              "chunk_index": 0,
+              "page": 1,
+              "score": 0.5732683,
+              "text_preview": "Software Requirements Specification (SRS)\nfor Teacher Evaluation System (TES)\n1. Introduction..........................."
+            },
+            {
+              "filename": "SRS document by team IRIS.pdf",
+              "document_id": "3df9a707344c4187a9df0a4fb9c76d1d",
+              "chunk_index": 11,
+              "page": 3,
+              "score": 0.66360575,
+              "text_preview": "bility: The system will be developed to support more and more students,\nteachers and courses without a reduction in perf"
+            },
+            {
+              "filename": "SRS document by team IRIS.pdf",
+              "document_id": "3df9a707344c4187a9df0a4fb9c76d1d",
+              "chunk_index": 9,
+              "page": 2,
+              "score": 0.5883996,
+              "text_preview": "tion System (TES) is a system that aims at computerizing and automating the teacher\nevaluation process in academic insti"
+            },
+            {
+              "filename": "SRS document by team IRIS.pdf",
+              "document_id": "3df9a707344c4187a9df0a4fb9c76d1d",
+              "chunk_index": 12,
+              "page": 4,
+              "score": 0.56421417,
+              "text_preview": "2. Overall Description\n2.1 Product Perspective\nTeacher Evaluation System (TES) is a web-based application aiming to digi"
+            },
+            {
+              "filename": "SRS document by team IRIS.pdf",
+              "document_id": "3df9a707344c4187a9df0a4fb9c76d1d",
+              "chunk_index": 44,
+              "page": 26,
+              "score": 0.5850747,
+              "text_preview": "6. System Design/ Modeling\n6.1 System Architecture Diagram\nIllustrates the architecture of the Teacher Evaluation System"
+            }
+          ],
+          "max_score": 0.66360575,
+          "expected_document_rank": 1,
+          "expected_chunk_found": "YES",
+          "result": "PASS",
+          "weakness": null,
+          "error": null
+        },
+        {
+          "id": "ds_srs_std",
+          "category": "document_specific",
+          "question": "According to the SRS document by team IRIS, which SRS standard does it reference?",
+          "follow_up": null,
+          "ambiguous": false,
+          "out_of_topic": false,
+          "expected_document": "SRS document by team IRIS.pdf",
+          "retrieval_query": "According to the SRS document by team IRIS, which SRS standard does it reference?",
+          "router": {
+            "router_routed": true,
+            "router_confidence": 4.0,
+            "router_scope_filenames": [
+              "SRS document by team IRIS.pdf"
+            ]
+          },
+          "retrieved_documents": [
+            "SRS document by team IRIS.pdf"
+          ],
+          "chunks": [
+            {
+              "filename": "SRS document by team IRIS.pdf",
+              "document_id": "3df9a707344c4187a9df0a4fb9c76d1d",
+              "chunk_index": 11,
+              "page": 3,
+              "score": 0.65738404,
+              "text_preview": "bility: The system will be developed to support more and more students,\nteachers and courses without a reduction in perf"
+            },
+            {
+              "filename": "SRS document by team IRIS.pdf",
+              "document_id": "3df9a707344c4187a9df0a4fb9c76d1d",
+              "chunk_index": 0,
+              "page": 1,
+              "score": 0.57091385,
+              "text_preview": "Software Requirements Specification (SRS)\nfor Teacher Evaluation System (TES)\n1. Introduction..........................."
+            },
+            {
+              "filename": "SRS document by team IRIS.pdf",
+              "document_id": "3df9a707344c4187a9df0a4fb9c76d1d",
+              "chunk_index": 7,
+              "page": 2,
+              "score": 0.56424916,
+              "text_preview": "duce specific programs of professional development to the faculty and enhance the overall\nacademic standards in the inst"
+            },
+            {
+              "filename": "SRS document by team IRIS.pdf",
+              "document_id": "3df9a707344c4187a9df0a4fb9c76d1d",
+              "chunk_index": 43,
+              "page": 25,
+              "score": 0.5280919,
+              "text_preview": "5.4 Software Quality Attributes\nAttribute Definition for TES Target / Metric Verification\nMaintainability Ease of modify"
+            },
+            {
+              "filename": "SRS document by team IRIS.pdf",
+              "document_id": "3df9a707344c4187a9df0a4fb9c76d1d",
+              "chunk_index": 25,
+              "page": 12,
+              "score": 0.53197926,
+              "text_preview": "Fig: ii\n● Charts:\n○ Radar Chart (module performance across engagement dimensions).\n○ Bar Charts (evaluation breakdown by"
+            }
+          ],
+          "max_score": 0.65738404,
+          "expected_document_rank": 1,
+          "expected_chunk_found": "NO",
+          "result": "FAIL",
+          "weakness": "expected_doc_present_but_keyword_chunk_missing",
+          "error": null
+        },
+        {
+          "id": "ds_web_tech",
+          "category": "document_specific",
+          "question": "According to the Web Application Project Proposal, what technologies are used?",
+          "follow_up": null,
+          "ambiguous": false,
+          "out_of_topic": false,
+          "expected_document": "Web Application Project Proposal.pdf",
+          "retrieval_query": "According to the Web Application Project Proposal, what technologies are used?",
+          "router": {
+            "router_routed": true,
+            "router_confidence": 5.5,
+            "router_scope_filenames": [
+              "Web Application Project Proposal.pdf"
+            ]
+          },
+          "retrieved_documents": [
+            "Web Application Project Proposal.pdf"
+          ],
+          "chunks": [
+            {
+              "filename": "Web Application Project Proposal.pdf",
+              "document_id": "86153cde32a74d31babd47c62c4b96ca",
+              "chunk_index": 0,
+              "page": 1,
+              "score": 0.67820734,
+              "text_preview": "Web Application Project Proposal\nWeb Applications Programming (ITS64504) Group\nAssignment\n1. Title of the Project\nOutdoo"
+            },
+            {
+              "filename": "Web Application Project Proposal.pdf",
+              "document_id": "86153cde32a74d31babd47c62c4b96ca",
+              "chunk_index": 3,
+              "page": 2,
+              "score": 0.61616766,
+              "text_preview": "the right equipment\nquickly. VI. Implement basic booking management where users can book gear and\nview their reservation"
+            },
+            {
+              "filename": "Web Application Project Proposal.pdf",
+              "document_id": "86153cde32a74d31babd47c62c4b96ca",
+              "chunk_index": 12,
+              "page": 7,
+              "score": 0.5959674,
+              "text_preview": "iii. Backend to Frontend: The backend dynamically generates pages or\nsends data to the frontend via AJAXresponses.\nC. Sy"
+            },
+            {
+              "filename": "Web Application Project Proposal.pdf",
+              "document_id": "86153cde32a74d31babd47c62c4b96ca",
+              "chunk_index": 15,
+              "page": 9,
+              "score": 0.59141034,
+              "text_preview": "D. Challenge: User Interface Design and Experience\n● Problem: Ensuring the web interface is user-friendly and responsive"
+            },
+            {
+              "filename": "Web Application Project Proposal.pdf",
+              "document_id": "86153cde32a74d31babd47c62c4b96ca",
+              "chunk_index": 4,
+              "page": 3,
+              "score": 0.60701203,
+              "text_preview": "◆ CSS – Used for styling the interface to ensure it is visually appealing\nand user-friendly. ◆ JavaScript – Enables dyna"
+            }
+          ],
+          "max_score": 0.67820734,
+          "expected_document_rank": 1,
+          "expected_chunk_found": "YES",
+          "result": "PASS",
+          "weakness": null,
+          "error": null
+        },
+        {
+          "id": "ds_web_name",
+          "category": "document_specific",
+          "question": "According to the Web Application Project Proposal, what is the platform called?",
+          "follow_up": null,
+          "ambiguous": false,
+          "out_of_topic": false,
+          "expected_document": "Web Application Project Proposal.pdf",
+          "retrieval_query": "According to the Web Application Project Proposal, what is the platform called?",
+          "router": {
+            "router_routed": true,
+            "router_confidence": 5.5,
+            "router_scope_filenames": [
+              "Web Application Project Proposal.pdf"
+            ]
+          },
+          "retrieved_documents": [
+            "Web Application Project Proposal.pdf"
+          ],
+          "chunks": [
+            {
+              "filename": "Web Application Project Proposal.pdf",
+              "document_id": "86153cde32a74d31babd47c62c4b96ca",
+              "chunk_index": 0,
+              "page": 1,
+              "score": 0.64583725,
+              "text_preview": "Web Application Project Proposal\nWeb Applications Programming (ITS64504) Group\nAssignment\n1. Title of the Project\nOutdoo"
+            },
+            {
+              "filename": "Web Application Project Proposal.pdf",
+              "document_id": "86153cde32a74d31babd47c62c4b96ca",
+              "chunk_index": 12,
+              "page": 7,
+              "score": 0.5215926,
+              "text_preview": "iii. Backend to Frontend: The backend dynamically generates pages or\nsends data to the frontend via AJAXresponses.\nC. Sy"
+            },
+            {
+              "filename": "Web Application Project Proposal.pdf",
+              "document_id": "86153cde32a74d31babd47c62c4b96ca",
+              "chunk_index": 15,
+              "page": 9,
+              "score": 0.54593694,
+              "text_preview": "D. Challenge: User Interface Design and Experience\n● Problem: Ensuring the web interface is user-friendly and responsive"
+            },
+            {
+              "filename": "Web Application Project Proposal.pdf",
+              "document_id": "86153cde32a74d31babd47c62c4b96ca",
+              "chunk_index": 2,
+              "page": 2,
+              "score": 0.52663875,
+              "text_preview": "Solution:\nOutdoor Gear Hub will streamline the rental process, allowing users to find, book,\nand pay for outdoor gear on"
+            },
+            {
+              "filename": "Web Application Project Proposal.pdf",
+              "document_id": "86153cde32a74d31babd47c62c4b96ca",
+              "chunk_index": 10,
+              "page": 6,
+              "score": 0.6055129,
+              "text_preview": "communicate with each other to ensure smooth and efficient operation of the\nplatform. A. High-Level Overview:\ni. Fronten"
+            }
+          ],
+          "max_score": 0.64583725,
+          "expected_document_rank": 1,
+          "expected_chunk_found": "YES",
+          "result": "PASS",
+          "weakness": null,
+          "error": null
+        },
+        {
+          "id": "ds_indi_where",
+          "category": "document_specific",
+          "question": "According to the Industrial Training Report, where did the training take place?",
+          "follow_up": null,
+          "ambiguous": false,
+          "out_of_topic": false,
+          "expected_document": "0355493_IndustrialTrainingReport_IND60308.pdf",
+          "retrieval_query": "According to the Industrial Training Report, where did the training take place?",
+          "router": {
+            "router_routed": false,
+            "router_confidence": 0.0,
+            "router_scope_filenames": []
+          },
+          "retrieved_documents": [
+            "0355493_IndustrialTrainingReport_IND60308.pdf"
+          ],
+          "chunks": [
+            {
+              "filename": "0355493_IndustrialTrainingReport_IND60308.pdf",
+              "document_id": "a4d02a66c8b144d499b49d1611a43439",
+              "chunk_index": 4,
+              "page": 4,
+              "score": 0.6356144,
+              "text_preview": "Abstract\nThis is an industrial training report on the industrial trainee experience of Subham\nKhadgi at Unic Digital Sol"
+            },
+            {
+              "filename": "0355493_IndustrialTrainingReport_IND60308.pdf",
+              "document_id": "a4d02a66c8b144d499b49d1611a43439",
+              "chunk_index": 95,
+              "page": 43,
+              "score": 0.6760144,
+              "text_preview": "In conclusion, the experience in the industrial training was very useful despite these\nlimitations. It gave me a lot of "
+            },
+            {
+              "filename": "0355493_IndustrialTrainingReport_IND60308.pdf",
+              "document_id": "a4d02a66c8b144d499b49d1611a43439",
+              "chunk_index": 77,
+              "page": 34,
+              "score": 0.66751814,
+              "text_preview": "the reflections on all the learning results and the role of the support provided by the\ncompany in the course of the int"
+            },
+            {
+              "filename": "0355493_IndustrialTrainingReport_IND60308.pdf",
+              "document_id": "a4d02a66c8b144d499b49d1611a43439",
+              "chunk_index": 103,
+              "page": 46,
+              "score": 0.6404992,
+              "text_preview": "ck\nof time did not allow exploring further as to the integration of the backend and the\nmethods of optimization of the f"
+            },
+            {
+              "filename": "0355493_IndustrialTrainingReport_IND60308.pdf",
+              "document_id": "a4d02a66c8b144d499b49d1611a43439",
+              "chunk_index": 50,
+              "page": 23,
+              "score": 0.6697018,
+              "text_preview": "Chapter 3: Training(s) attended\n3.1 Introduction\nIn my UDS industrial training, I attended a number of structured traini"
+            }
+          ],
+          "max_score": 0.6760144,
+          "expected_document_rank": 1,
+          "expected_chunk_found": "YES",
+          "result": "PASS",
+          "weakness": null,
+          "error": null
+        },
+        {
+          "id": "ds_cv_degree",
+          "category": "document_specific",
+          "question": "According to Subham Khadgi's CV, what degree did he complete?",
+          "follow_up": null,
+          "ambiguous": false,
+          "out_of_topic": false,
+          "expected_document": "Subham_khadgi_CV.pdf",
+          "retrieval_query": "According to Subham Khadgi's CV, what degree did he complete?",
+          "router": {
+            "router_routed": true,
+            "router_confidence": 4.5,
+            "router_scope_filenames": [
+              "Subham_khadgi_CV.pdf"
+            ]
+          },
+          "retrieved_documents": [
+            "Subham_khadgi_CV.pdf"
+          ],
+          "chunks": [
+            {
+              "filename": "Subham_khadgi_CV.pdf",
+              "document_id": "6be81f3af7ae4e15b20487a3f899e023",
+              "chunk_index": 0,
+              "page": 1,
+              "score": 0.6542131,
+              "text_preview": "Subham\nKhadgi\nCONTACT SUMMARY\n9843738970\nI am a BCS (H ons) Computer Science graduat e passionate\nsubhamkhadgiisme@gmail"
+            },
+            {
+              "filename": "Subham_khadgi_CV.pdf",
+              "document_id": "6be81f3af7ae4e15b20487a3f899e023",
+              "chunk_index": 1,
+              "page": 2,
+              "score": 0.4417771,
+              "text_preview": "PROJECTS\n• Food donation App UI/UX (Figma)\n• Connecting patients and doctors digitally UI/UX (Figma)\n• Weather App (Html"
+            }
+          ],
+          "max_score": 0.6542131,
+          "expected_document_rank": 1,
+          "expected_chunk_found": "YES",
+          "result": "PASS",
+          "weakness": null,
+          "error": null
+        },
+        {
+          "id": "cs_srs_safe3",
+          "category": "content_specific",
+          "question": "The SRS labels requirements as SAFE; what does SAFE-3 cover?",
+          "follow_up": null,
+          "ambiguous": false,
+          "out_of_topic": false,
+          "expected_document": "SRS document by team IRIS.pdf",
+          "retrieval_query": "The SRS labels requirements as SAFE; what does SAFE-3 cover?",
+          "router": {
+            "router_routed": true,
+            "router_confidence": 1.0,
+            "router_scope_filenames": [
+              "SRS document by team IRIS.pdf"
+            ]
+          },
+          "retrieved_documents": [
+            "SRS document by team IRIS.pdf"
+          ],
+          "chunks": [
+            {
+              "filename": "SRS document by team IRIS.pdf",
+              "document_id": "3df9a707344c4187a9df0a4fb9c76d1d",
+              "chunk_index": 41,
+              "page": 23,
+              "score": 0.617593,
+              "text_preview": "ID Requirement Target / Policy Verification\nSAFE-1 Data integrity & No duplicate Unit/integration tests;\nidempotency sub"
+            },
+            {
+              "filename": "SRS document by team IRIS.pdf",
+              "document_id": "3df9a707344c4187a9df0a4fb9c76d1d",
+              "chunk_index": 0,
+              "page": 1,
+              "score": 0.49541086,
+              "text_preview": "Software Requirements Specification (SRS)\nfor Teacher Evaluation System (TES)\n1. Introduction..........................."
+            },
+            {
+              "filename": "SRS document by team IRIS.pdf",
+              "document_id": "3df9a707344c4187a9df0a4fb9c76d1d",
+              "chunk_index": 11,
+              "page": 3,
+              "score": 0.5855634,
+              "text_preview": "bility: The system will be developed to support more and more students,\nteachers and courses without a reduction in perf"
+            },
+            {
+              "filename": "SRS document by team IRIS.pdf",
+              "document_id": "3df9a707344c4187a9df0a4fb9c76d1d",
+              "chunk_index": 42,
+              "page": 24,
+              "score": 0.56134534,
+              "text_preview": "5.3 Security Requirement\nID Requirement Target / Control Verification\nSEC-1 Transport & storage TLS 1.2+ in transit; Con"
+            },
+            {
+              "filename": "SRS document by team IRIS.pdf",
+              "document_id": "3df9a707344c4187a9df0a4fb9c76d1d",
+              "chunk_index": 40,
+              "page": 22,
+              "score": 0.54471177,
+              "text_preview": "ring) hours for 100k report\nstudents/5k courses\nPERF-7 Exports CSV/PDF/XLSX Timed export test\ngenerated ≤ 60 s for\n10k r"
+            }
+          ],
+          "max_score": 0.617593,
+          "expected_document_rank": 1,
+          "expected_chunk_found": "YES",
+          "result": "PASS",
+          "weakness": null,
+          "error": null
+        },
+        {
+          "id": "cs_cv_langs",
+          "category": "content_specific",
+          "question": "What programming languages does Subham Khadgi list on his CV?",
+          "follow_up": null,
+          "ambiguous": false,
+          "out_of_topic": false,
+          "expected_document": "Subham_khadgi_CV.pdf",
+          "retrieval_query": "What programming languages does Subham Khadgi list on his CV?",
+          "router": {
+            "router_routed": true,
+            "router_confidence": 4.5,
+            "router_scope_filenames": [
+              "Subham_khadgi_CV.pdf"
+            ]
+          },
+          "retrieved_documents": [
+            "Subham_khadgi_CV.pdf"
+          ],
+          "chunks": [
+            {
+              "filename": "Subham_khadgi_CV.pdf",
+              "document_id": "6be81f3af7ae4e15b20487a3f899e023",
+              "chunk_index": 0,
+              "page": 1,
+              "score": 0.70454854,
+              "text_preview": "Subham\nKhadgi\nCONTACT SUMMARY\n9843738970\nI am a BCS (H ons) Computer Science graduat e passionate\nsubhamkhadgiisme@gmail"
+            },
+            {
+              "filename": "Subham_khadgi_CV.pdf",
+              "document_id": "6be81f3af7ae4e15b20487a3f899e023",
+              "chunk_index": 1,
+              "page": 2,
+              "score": 0.5418377,
+              "text_preview": "PROJECTS\n• Food donation App UI/UX (Figma)\n• Connecting patients and doctors digitally UI/UX (Figma)\n• Weather App (Html"
+            }
+          ],
+          "max_score": 0.70454854,
+          "expected_document_rank": 1,
+          "expected_chunk_found": "YES",
+          "result": "PASS",
+          "weakness": null,
+          "error": null
+        },
+        {
+          "id": "cs_web_objective",
+          "category": "content_specific",
+          "question": "What is the main objective of the web project?",
+          "follow_up": null,
+          "ambiguous": false,
+          "out_of_topic": false,
+          "expected_document": "Web Application Project Proposal.pdf",
+          "retrieval_query": "What is the main objective of the web project?",
+          "router": {
+            "router_routed": true,
+            "router_confidence": 3.5,
+            "router_scope_filenames": [
+              "Web Application Project Proposal.pdf"
+            ]
+          },
+          "retrieved_documents": [
+            "Web Application Project Proposal.pdf"
+          ],
+          "chunks": [
+            {
+              "filename": "Web Application Project Proposal.pdf",
+              "document_id": "86153cde32a74d31babd47c62c4b96ca",
+              "chunk_index": 16,
+              "page": 9,
+              "score": 0.4829989,
+              "text_preview": "s to ensure cross-platform compatibility. ➢ Continuously test the platform during the development process\nand fix bugs p"
+            },
+            {
+              "filename": "Web Application Project Proposal.pdf",
+              "document_id": "86153cde32a74d31babd47c62c4b96ca",
+              "chunk_index": 3,
+              "page": 2,
+              "score": 0.50429386,
+              "text_preview": "the right equipment\nquickly. VI. Implement basic booking management where users can book gear and\nview their reservation"
+            },
+            {
+              "filename": "Web Application Project Proposal.pdf",
+              "document_id": "86153cde32a74d31babd47c62c4b96ca",
+              "chunk_index": 0,
+              "page": 1,
+              "score": 0.5628103,
+              "text_preview": "Web Application Project Proposal\nWeb Applications Programming (ITS64504) Group\nAssignment\n1. Title of the Project\nOutdoo"
+            },
+            {
+              "filename": "Web Application Project Proposal.pdf",
+              "document_id": "86153cde32a74d31babd47c62c4b96ca",
+              "chunk_index": 12,
+              "page": 7,
+              "score": 0.5301194,
+              "text_preview": "iii. Backend to Frontend: The backend dynamically generates pages or\nsends data to the frontend via AJAXresponses.\nC. Sy"
+            },
+            {
+              "filename": "Web Application Project Proposal.pdf",
+              "document_id": "86153cde32a74d31babd47c62c4b96ca",
+              "chunk_index": 10,
+              "page": 6,
+              "score": 0.546577,
+              "text_preview": "communicate with each other to ensure smooth and efficient operation of the\nplatform. A. High-Level Overview:\ni. Fronten"
+            }
+          ],
+          "max_score": 0.5628103,
+          "expected_document_rank": 1,
+          "expected_chunk_found": "YES",
+          "result": "PASS",
+          "weakness": null,
+          "error": null
+        },
+        {
+          "id": "cs_indi_role",
+          "category": "content_specific",
+          "question": "What role did the trainee aim to work as after the training?",
+          "follow_up": null,
+          "ambiguous": false,
+          "out_of_topic": false,
+          "expected_document": "0355493_IndustrialTrainingReport_IND60308.pdf",
+          "retrieval_query": "What role did the trainee aim to work as after the training?",
+          "router": {
+            "router_routed": false,
+            "router_confidence": 0.0,
+            "router_scope_filenames": []
+          },
+          "retrieved_documents": [
+            "0355493_IndustrialTrainingReport_IND60308.pdf"
+          ],
+          "chunks": [
+            {
+              "filename": "0355493_IndustrialTrainingReport_IND60308.pdf",
+              "document_id": "a4d02a66c8b144d499b49d1611a43439",
+              "chunk_index": 95,
+              "page": 43,
+              "score": 0.6296915,
+              "text_preview": "In conclusion, the experience in the industrial training was very useful despite these\nlimitations. It gave me a lot of "
+            },
+            {
+              "filename": "0355493_IndustrialTrainingReport_IND60308.pdf",
+              "document_id": "a4d02a66c8b144d499b49d1611a43439",
+              "chunk_index": 53,
+              "page": 24,
+              "score": 0.6557535,
+              "text_preview": "de my knowledge of the industry standards, best practice, and the role and essence\nof effective communication and team b"
+            },
+            {
+              "filename": "0355493_IndustrialTrainingReport_IND60308.pdf",
+              "document_id": "a4d02a66c8b144d499b49d1611a43439",
+              "chunk_index": 50,
+              "page": 23,
+              "score": 0.65211535,
+              "text_preview": "Chapter 3: Training(s) attended\n3.1 Introduction\nIn my UDS industrial training, I attended a number of structured traini"
+            },
+            {
+              "filename": "0355493_IndustrialTrainingReport_IND60308.pdf",
+              "document_id": "a4d02a66c8b144d499b49d1611a43439",
+              "chunk_index": 103,
+              "page": 46,
+              "score": 0.61717075,
+              "text_preview": "ck\nof time did not allow exploring further as to the integration of the backend and the\nmethods of optimization of the f"
+            },
+            {
+              "filename": "0355493_IndustrialTrainingReport_IND60308.pdf",
+              "document_id": "a4d02a66c8b144d499b49d1611a43439",
+              "chunk_index": 4,
+              "page": 4,
+              "score": 0.62270904,
+              "text_preview": "Abstract\nThis is an industrial training report on the industrial trainee experience of Subham\nKhadgi at Unic Digital Sol"
+            }
+          ],
+          "max_score": 0.6557535,
+          "expected_document_rank": 1,
+          "expected_chunk_found": "YES",
+          "result": "PASS",
+          "weakness": null,
+          "error": null
+        },
+        {
+          "id": "cs_cv_project",
+          "category": "content_specific",
+          "question": "Name one project listed on Subham Khadgi's CV.",
+          "follow_up": null,
+          "ambiguous": false,
+          "out_of_topic": false,
+          "expected_document": "Subham_khadgi_CV.pdf",
+          "retrieval_query": "Name one project listed on Subham Khadgi's CV.",
+          "router": {
+            "router_routed": true,
+            "router_confidence": 4.5,
+            "router_scope_filenames": [
+              "Subham_khadgi_CV.pdf"
+            ]
+          },
+          "retrieved_documents": [
+            "Subham_khadgi_CV.pdf"
+          ],
+          "chunks": [
+            {
+              "filename": "Subham_khadgi_CV.pdf",
+              "document_id": "6be81f3af7ae4e15b20487a3f899e023",
+              "chunk_index": 0,
+              "page": 1,
+              "score": 0.65060574,
+              "text_preview": "Subham\nKhadgi\nCONTACT SUMMARY\n9843738970\nI am a BCS (H ons) Computer Science graduat e passionate\nsubhamkhadgiisme@gmail"
+            },
+            {
+              "filename": "Subham_khadgi_CV.pdf",
+              "document_id": "6be81f3af7ae4e15b20487a3f899e023",
+              "chunk_index": 1,
+              "page": 2,
+              "score": 0.5831198,
+              "text_preview": "PROJECTS\n• Food donation App UI/UX (Figma)\n• Connecting patients and doctors digitally UI/UX (Figma)\n• Weather App (Html"
+            }
+          ],
+          "max_score": 0.65060574,
+          "expected_document_rank": 1,
+          "expected_chunk_found": "YES",
+          "result": "PASS",
+          "weakness": null,
+          "error": null
+        },
+        {
+          "id": "cs_tes_where",
+          "category": "content_specific",
+          "question": "Which document describes the Teacher Evaluation System?",
+          "follow_up": null,
+          "ambiguous": false,
+          "out_of_topic": false,
+          "expected_document": "SRS document by team IRIS.pdf",
+          "retrieval_query": "Which document describes the Teacher Evaluation System?",
+          "router": {
+            "router_routed": false,
+            "router_confidence": 0.0,
+            "router_scope_filenames": []
+          },
+          "retrieved_documents": [
+            "SRS document by team IRIS.pdf"
+          ],
+          "chunks": [
+            {
+              "filename": "SRS document by team IRIS.pdf",
+              "document_id": "3df9a707344c4187a9df0a4fb9c76d1d",
+              "chunk_index": 12,
+              "page": 4,
+              "score": 0.7757962,
+              "text_preview": "2. Overall Description\n2.1 Product Perspective\nTeacher Evaluation System (TES) is a web-based application aiming to digi"
+            },
+            {
+              "filename": "SRS document by team IRIS.pdf",
+              "document_id": "3df9a707344c4187a9df0a4fb9c76d1d",
+              "chunk_index": 6,
+              "page": 2,
+              "score": 0.7794105,
+              "text_preview": "1. Introduction\n1.1 Purpose\nThe Teacher Evaluation System (TES) aims at providing a platform that is structured, reliabl"
+            },
+            {
+              "filename": "SRS document by team IRIS.pdf",
+              "document_id": "3df9a707344c4187a9df0a4fb9c76d1d",
+              "chunk_index": 44,
+              "page": 26,
+              "score": 0.70833176,
+              "text_preview": "6. System Design/ Modeling\n6.1 System Architecture Diagram\nIllustrates the architecture of the Teacher Evaluation System"
+            },
+            {
+              "filename": "SRS document by team IRIS.pdf",
+              "document_id": "3df9a707344c4187a9df0a4fb9c76d1d",
+              "chunk_index": 48,
+              "page": 30,
+              "score": 0.73192513,
+              "text_preview": "6.7 State Diagram\nThe state diagram represents the lifecycle of a survey in the Teacher Evaluation System (TES). It\nstar"
+            },
+            {
+              "filename": "SRS document by team IRIS.pdf",
+              "document_id": "3df9a707344c4187a9df0a4fb9c76d1d",
+              "chunk_index": 0,
+              "page": 1,
+              "score": 0.74842227,
+              "text_preview": "Software Requirements Specification (SRS)\nfor Teacher Evaluation System (TES)\n1. Introduction..........................."
+            }
+          ],
+          "max_score": 0.7794105,
+          "expected_document_rank": 1,
+          "expected_chunk_found": "YES",
+          "result": "PASS",
+          "weakness": null,
+          "error": null
+        },
+        {
+          "id": "var_tech_1",
+          "category": "wording_variation",
+          "question": "What frontend technologies are used in the Web Application Project Proposal?",
+          "follow_up": null,
+          "ambiguous": false,
+          "out_of_topic": false,
+          "expected_document": "Web Application Project Proposal.pdf",
+          "retrieval_query": "What frontend technologies are used in the Web Application Project Proposal?",
+          "router": {
+            "router_routed": true,
+            "router_confidence": 5.5,
+            "router_scope_filenames": [
+              "Web Application Project Proposal.pdf"
+            ]
+          },
+          "retrieved_documents": [
+            "Web Application Project Proposal.pdf"
+          ],
+          "chunks": [
+            {
+              "filename": "Web Application Project Proposal.pdf",
+              "document_id": "86153cde32a74d31babd47c62c4b96ca",
+              "chunk_index": 12,
+              "page": 7,
+              "score": 0.6218337,
+              "text_preview": "iii. Backend to Frontend: The backend dynamically generates pages or\nsends data to the frontend via AJAXresponses.\nC. Sy"
+            },
+            {
+              "filename": "Web Application Project Proposal.pdf",
+              "document_id": "86153cde32a74d31babd47c62c4b96ca",
+              "chunk_index": 3,
+              "page": 2,
+              "score": 0.5991406,
+              "text_preview": "the right equipment\nquickly. VI. Implement basic booking management where users can book gear and\nview their reservation"
+            },
+            {
+              "filename": "Web Application Project Proposal.pdf",
+              "document_id": "86153cde32a74d31babd47c62c4b96ca",
+              "chunk_index": 0,
+              "page": 1,
+              "score": 0.6427351,
+              "text_preview": "Web Application Project Proposal\nWeb Applications Programming (ITS64504) Group\nAssignment\n1. Title of the Project\nOutdoo"
+            },
+            {
+              "filename": "Web Application Project Proposal.pdf",
+              "document_id": "86153cde32a74d31babd47c62c4b96ca",
+              "chunk_index": 10,
+              "page": 6,
+              "score": 0.6109894,
+              "text_preview": "communicate with each other to ensure smooth and efficient operation of the\nplatform. A. High-Level Overview:\ni. Fronten"
+            },
+            {
+              "filename": "Web Application Project Proposal.pdf",
+              "document_id": "86153cde32a74d31babd47c62c4b96ca",
+              "chunk_index": 15,
+              "page": 9,
+              "score": 0.58082765,
+              "text_preview": "D. Challenge: User Interface Design and Experience\n● Problem: Ensuring the web interface is user-friendly and responsive"
+            }
+          ],
+          "max_score": 0.6427351,
+          "expected_document_rank": 1,
+          "expected_chunk_found": "YES",
+          "result": "PASS",
+          "weakness": null,
+          "error": null
+        },
+        {
+          "id": "var_tech_2",
+          "category": "wording_variation",
+          "question": "Which frontend technologies does the Web project use?",
+          "follow_up": null,
+          "ambiguous": false,
+          "out_of_topic": false,
+          "expected_document": "Web Application Project Proposal.pdf",
+          "retrieval_query": "Which frontend technologies does the Web project use?",
+          "router": {
+            "router_routed": true,
+            "router_confidence": 3.5,
+            "router_scope_filenames": [
+              "Web Application Project Proposal.pdf"
+            ]
+          },
+          "retrieved_documents": [
+            "Web Application Project Proposal.pdf"
+          ],
+          "chunks": [
+            {
+              "filename": "Web Application Project Proposal.pdf",
+              "document_id": "86153cde32a74d31babd47c62c4b96ca",
+              "chunk_index": 12,
+              "page": 7,
+              "score": 0.6030078,
+              "text_preview": "iii. Backend to Frontend: The backend dynamically generates pages or\nsends data to the frontend via AJAXresponses.\nC. Sy"
+            },
+            {
+              "filename": "Web Application Project Proposal.pdf",
+              "document_id": "86153cde32a74d31babd47c62c4b96ca",
+              "chunk_index": 3,
+              "page": 2,
+              "score": 0.5905851,
+              "text_preview": "the right equipment\nquickly. VI. Implement basic booking management where users can book gear and\nview their reservation"
+            },
+            {
+              "filename": "Web Application Project Proposal.pdf",
+              "document_id": "86153cde32a74d31babd47c62c4b96ca",
+              "chunk_index": 10,
+              "page": 6,
+              "score": 0.6008252,
+              "text_preview": "communicate with each other to ensure smooth and efficient operation of the\nplatform. A. High-Level Overview:\ni. Fronten"
+            },
+            {
+              "filename": "Web Application Project Proposal.pdf",
+              "document_id": "86153cde32a74d31babd47c62c4b96ca",
+              "chunk_index": 15,
+              "page": 9,
+              "score": 0.5668031,
+              "text_preview": "D. Challenge: User Interface Design and Experience\n● Problem: Ensuring the web interface is user-friendly and responsive"
+            },
+            {
+              "filename": "Web Application Project Proposal.pdf",
+              "document_id": "86153cde32a74d31babd47c62c4b96ca",
+              "chunk_index": 5,
+              "page": 3,
+              "score": 0.5794289,
+              "text_preview": "ssary environment for local development,\nincluding Apache, MySQL, and PHP, allowing for testing and\ndebugging before dep"
+            }
+          ],
+          "max_score": 0.6030078,
+          "expected_document_rank": 1,
+          "expected_chunk_found": "YES",
+          "result": "PASS",
+          "weakness": null,
+          "error": null
+        },
+        {
+          "id": "var_tech_3",
+          "category": "wording_variation",
+          "question": "What technologies is the front end of the project built with?",
+          "follow_up": null,
+          "ambiguous": false,
+          "out_of_topic": false,
+          "expected_document": "Web Application Project Proposal.pdf",
+          "retrieval_query": "What technologies is the front end of the project built with?",
+          "router": {
+            "router_routed": true,
+            "router_confidence": 2.5,
+            "router_scope_filenames": [
+              "Web Application Project Proposal.pdf"
+            ]
+          },
+          "retrieved_documents": [
+            "Web Application Project Proposal.pdf"
+          ],
+          "chunks": [
+            {
+              "filename": "Web Application Project Proposal.pdf",
+              "document_id": "86153cde32a74d31babd47c62c4b96ca",
+              "chunk_index": 3,
+              "page": 2,
+              "score": 0.58193845,
+              "text_preview": "the right equipment\nquickly. VI. Implement basic booking management where users can book gear and\nview their reservation"
+            },
+            {
+              "filename": "Web Application Project Proposal.pdf",
+              "document_id": "86153cde32a74d31babd47c62c4b96ca",
+              "chunk_index": 12,
+              "page": 7,
+              "score": 0.5644369,
+              "text_preview": "iii. Backend to Frontend: The backend dynamically generates pages or\nsends data to the frontend via AJAXresponses.\nC. Sy"
+            },
+            {
+              "filename": "Web Application Project Proposal.pdf",
+              "document_id": "86153cde32a74d31babd47c62c4b96ca",
+              "chunk_index": 10,
+              "page": 6,
+              "score": 0.5612262,
+              "text_preview": "communicate with each other to ensure smooth and efficient operation of the\nplatform. A. High-Level Overview:\ni. Fronten"
+            },
+            {
+              "filename": "Web Application Project Proposal.pdf",
+              "document_id": "86153cde32a74d31babd47c62c4b96ca",
+              "chunk_index": 5,
+              "page": 3,
+              "score": 0.534022,
+              "text_preview": "ssary environment for local development,\nincluding Apache, MySQL, and PHP, allowing for testing and\ndebugging before dep"
+            },
+            {
+              "filename": "Web Application Project Proposal.pdf",
+              "document_id": "86153cde32a74d31babd47c62c4b96ca",
+              "chunk_index": 16,
+              "page": 9,
+              "score": 0.59095395,
+              "text_preview": "s to ensure cross-platform compatibility. ➢ Continuously test the platform during the development process\nand fix bugs p"
+            }
+          ],
+          "max_score": 0.59095395,
+          "expected_document_rank": 1,
+          "expected_chunk_found": "YES",
+          "result": "PASS",
+          "weakness": null,
+          "error": null
+        },
+        {
+          "id": "var_tech_4",
+          "category": "wording_variation",
+          "question": "What frontend stack is mentioned in the project proposal?",
+          "follow_up": null,
+          "ambiguous": false,
+          "out_of_topic": false,
+          "expected_document": "Web Application Project Proposal.pdf",
+          "retrieval_query": "What frontend stack is mentioned in the project proposal?",
+          "router": {
+            "router_routed": true,
+            "router_confidence": 3.5,
+            "router_scope_filenames": [
+              "Web Application Project Proposal.pdf"
+            ]
+          },
+          "retrieved_documents": [
+            "Web Application Project Proposal.pdf"
+          ],
+          "chunks": [
+            {
+              "filename": "Web Application Project Proposal.pdf",
+              "document_id": "86153cde32a74d31babd47c62c4b96ca",
+              "chunk_index": 3,
+              "page": 2,
+              "score": 0.5587203,
+              "text_preview": "the right equipment\nquickly. VI. Implement basic booking management where users can book gear and\nview their reservation"
+            },
+            {
+              "filename": "Web Application Project Proposal.pdf",
+              "document_id": "86153cde32a74d31babd47c62c4b96ca",
+              "chunk_index": 12,
+              "page": 7,
+              "score": 0.5429183,
+              "text_preview": "iii. Backend to Frontend: The backend dynamically generates pages or\nsends data to the frontend via AJAXresponses.\nC. Sy"
+            },
+            {
+              "filename": "Web Application Project Proposal.pdf",
+              "document_id": "86153cde32a74d31babd47c62c4b96ca",
+              "chunk_index": 5,
+              "page": 3,
+              "score": 0.53312504,
+              "text_preview": "ssary environment for local development,\nincluding Apache, MySQL, and PHP, allowing for testing and\ndebugging before dep"
+            },
+            {
+              "filename": "Web Application Project Proposal.pdf",
+              "document_id": "86153cde32a74d31babd47c62c4b96ca",
+              "chunk_index": 10,
+              "page": 6,
+              "score": 0.57263684,
+              "text_preview": "communicate with each other to ensure smooth and efficient operation of the\nplatform. A. High-Level Overview:\ni. Fronten"
+            },
+            {
+              "filename": "Web Application Project Proposal.pdf",
+              "document_id": "86153cde32a74d31babd47c62c4b96ca",
+              "chunk_index": 0,
+              "page": 1,
+              "score": 0.55999434,
+              "text_preview": "Web Application Project Proposal\nWeb Applications Programming (ITS64504) Group\nAssignment\n1. Title of the Project\nOutdoo"
+            }
+          ],
+          "max_score": 0.57263684,
+          "expected_document_rank": 1,
+          "expected_chunk_found": "YES",
+          "result": "PASS",
+          "weakness": null,
+          "error": null
+        },
+        {
+          "id": "gen_scale",
+          "category": "generic",
+          "question": "Does the system support more students and teachers without a loss in performance?",
+          "follow_up": null,
+          "ambiguous": false,
+          "out_of_topic": false,
+          "expected_document": "SRS document by team IRIS.pdf",
+          "retrieval_query": "Does the system support more students and teachers without a loss in performance?",
+          "router": {
+            "router_routed": false,
+            "router_confidence": 0.0,
+            "router_scope_filenames": []
+          },
+          "retrieved_documents": [
+            "SRS document by team IRIS.pdf"
+          ],
+          "chunks": [
+            {
+              "filename": "SRS document by team IRIS.pdf",
+              "document_id": "3df9a707344c4187a9df0a4fb9c76d1d",
+              "chunk_index": 11,
+              "page": 3,
+              "score": 0.69688714,
+              "text_preview": "bility: The system will be developed to support more and more students,\nteachers and courses without a reduction in perf"
+            },
+            {
+              "filename": "SRS document by team IRIS.pdf",
+              "document_id": "3df9a707344c4187a9df0a4fb9c76d1d",
+              "chunk_index": 12,
+              "page": 4,
+              "score": 0.6576479,
+              "text_preview": "2. Overall Description\n2.1 Product Perspective\nTeacher Evaluation System (TES) is a web-based application aiming to digi"
+            },
+            {
+              "filename": "SRS document by team IRIS.pdf",
+              "document_id": "3df9a707344c4187a9df0a4fb9c76d1d",
+              "chunk_index": 22,
+              "page": 10,
+              "score": 0.637326,
+              "text_preview": "● Survey assignment: The system must allow admins to assign surveys to specific classes, courses\nor teachers. ● Student "
+            },
+            {
+              "filename": "SRS document by team IRIS.pdf",
+              "document_id": "3df9a707344c4187a9df0a4fb9c76d1d",
+              "chunk_index": 9,
+              "page": 2,
+              "score": 0.6695581,
+              "text_preview": "tion System (TES) is a system that aims at computerizing and automating the teacher\nevaluation process in academic insti"
+            },
+            {
+              "filename": "SRS document by team IRIS.pdf",
+              "document_id": "3df9a707344c4187a9df0a4fb9c76d1d",
+              "chunk_index": 14,
+              "page": 5,
+              "score": 0.6492076,
+              "text_preview": "TES offers a wide range of features that together creates a complete end to end teacher evaluation\nsolution. These inclu"
+            }
+          ],
+          "max_score": 0.69688714,
+          "expected_document_rank": 1,
+          "expected_chunk_found": "YES",
+          "result": "PASS",
+          "weakness": null,
+          "error": null
+        },
+        {
+          "id": "gen_outdoor",
+          "category": "generic",
+          "question": "What is the Outdoor Gear Hub project about?",
+          "follow_up": null,
+          "ambiguous": false,
+          "out_of_topic": false,
+          "expected_document": "Web Application Project Proposal.pdf",
+          "retrieval_query": "What is the Outdoor Gear Hub project about?",
+          "router": {
+            "router_routed": true,
+            "router_confidence": 2.5,
+            "router_scope_filenames": [
+              "Web Application Project Proposal.pdf"
+            ]
+          },
+          "retrieved_documents": [
+            "Web Application Project Proposal.pdf"
+          ],
+          "chunks": [
+            {
+              "filename": "Web Application Project Proposal.pdf",
+              "document_id": "86153cde32a74d31babd47c62c4b96ca",
+              "chunk_index": 0,
+              "page": 1,
+              "score": 0.7001456,
+              "text_preview": "Web Application Project Proposal\nWeb Applications Programming (ITS64504) Group\nAssignment\n1. Title of the Project\nOutdoo"
+            },
+            {
+              "filename": "Web Application Project Proposal.pdf",
+              "document_id": "86153cde32a74d31babd47c62c4b96ca",
+              "chunk_index": 2,
+              "page": 2,
+              "score": 0.7059771,
+              "text_preview": "Solution:\nOutdoor Gear Hub will streamline the rental process, allowing users to find, book,\nand pay for outdoor gear on"
+            },
+            {
+              "filename": "Web Application Project Proposal.pdf",
+              "document_id": "86153cde32a74d31babd47c62c4b96ca",
+              "chunk_index": 16,
+              "page": 9,
+              "score": 0.750976,
+              "text_preview": "s to ensure cross-platform compatibility. ➢ Continuously test the platform during the development process\nand fix bugs p"
+            },
+            {
+              "filename": "Web Application Project Proposal.pdf",
+              "document_id": "86153cde32a74d31babd47c62c4b96ca",
+              "chunk_index": 5,
+              "page": 3,
+              "score": 0.61147225,
+              "text_preview": "ssary environment for local development,\nincluding Apache, MySQL, and PHP, allowing for testing and\ndebugging before dep"
+            },
+            {
+              "filename": "Web Application Project Proposal.pdf",
+              "document_id": "86153cde32a74d31babd47c62c4b96ca",
+              "chunk_index": 12,
+              "page": 7,
+              "score": 0.60591686,
+              "text_preview": "iii. Backend to Frontend: The backend dynamically generates pages or\nsends data to the frontend via AJAXresponses.\nC. Sy"
+            }
+          ],
+          "max_score": 0.750976,
+          "expected_document_rank": 1,
+          "expected_chunk_found": "YES",
+          "result": "PASS",
+          "weakness": null,
+          "error": null
+        },
+        {
+          "id": "gen_cv_skills",
+          "category": "generic",
+          "question": "What skills does Subham Khadgi mention?",
+          "follow_up": null,
+          "ambiguous": false,
+          "out_of_topic": false,
+          "expected_document": "Subham_khadgi_CV.pdf",
+          "retrieval_query": "What skills does Subham Khadgi mention?",
+          "router": {
+            "router_routed": true,
+            "router_confidence": 2.0,
+            "router_scope_filenames": [
+              "Subham_khadgi_CV.pdf"
+            ]
+          },
+          "retrieved_documents": [
+            "Subham_khadgi_CV.pdf"
+          ],
+          "chunks": [
+            {
+              "filename": "Subham_khadgi_CV.pdf",
+              "document_id": "6be81f3af7ae4e15b20487a3f899e023",
+              "chunk_index": 0,
+              "page": 1,
+              "score": 0.6754791,
+              "text_preview": "Subham\nKhadgi\nCONTACT SUMMARY\n9843738970\nI am a BCS (H ons) Computer Science graduat e passionate\nsubhamkhadgiisme@gmail"
+            },
+            {
+              "filename": "Subham_khadgi_CV.pdf",
+              "document_id": "6be81f3af7ae4e15b20487a3f899e023",
+              "chunk_index": 1,
+              "page": 2,
+              "score": 0.47959098,
+              "text_preview": "PROJECTS\n• Food donation App UI/UX (Figma)\n• Connecting patients and doctors digitally UI/UX (Figma)\n• Weather App (Html"
+            }
+          ],
+          "max_score": 0.6754791,
+          "expected_document_rank": 1,
+          "expected_chunk_found": "YES",
+          "result": "PASS",
+          "weakness": null,
+          "error": null
+        },
+        {
+          "id": "gen_supervisor",
+          "category": "generic",
+          "question": "Who supervised the industrial training?",
+          "follow_up": null,
+          "ambiguous": false,
+          "out_of_topic": false,
+          "expected_document": "0355493_IndustrialTrainingReport_IND60308.pdf",
+          "retrieval_query": "Who supervised the industrial training?",
+          "router": {
+            "router_routed": false,
+            "router_confidence": 0.0,
+            "router_scope_filenames": []
+          },
+          "retrieved_documents": [
+            "0355493_IndustrialTrainingReport_IND60308.pdf"
+          ],
+          "chunks": [
+            {
+              "filename": "0355493_IndustrialTrainingReport_IND60308.pdf",
+              "document_id": "a4d02a66c8b144d499b49d1611a43439",
+              "chunk_index": 0,
+              "page": 1,
+              "score": 0.6654251,
+              "text_preview": "INDUSTRIAL TRAINING\n(IND60308)\nUnic Digital Solution\n(UDS)\nSUBHAM KHADGI (0355493)\nSchool of Computer Science\nBachelor o"
+            },
+            {
+              "filename": "0355493_IndustrialTrainingReport_IND60308.pdf",
+              "document_id": "a4d02a66c8b144d499b49d1611a43439",
+              "chunk_index": 1,
+              "page": 2,
+              "score": 0.64685756,
+              "text_preview": "INDUSTRIAL TRAINING\n(IND60308)\nUnic Digital Solution\n(UDS)\nSUBHAM KHADGI (0355493)\nSchool of Computer Science\nBachelor o"
+            },
+            {
+              "filename": "0355493_IndustrialTrainingReport_IND60308.pdf",
+              "document_id": "a4d02a66c8b144d499b49d1611a43439",
+              "chunk_index": 102,
+              "page": 46,
+              "score": 0.65142214,
+              "text_preview": "Suitability of Organization\nUnic Digital Solution proved to be an appropriate organization to work in with regard\nto ind"
+            },
+            {
+              "filename": "0355493_IndustrialTrainingReport_IND60308.pdf",
+              "document_id": "a4d02a66c8b144d499b49d1611a43439",
+              "chunk_index": 77,
+              "page": 34,
+              "score": 0.6611309,
+              "text_preview": "the reflections on all the learning results and the role of the support provided by the\ncompany in the course of the int"
+            },
+            {
+              "filename": "0355493_IndustrialTrainingReport_IND60308.pdf",
+              "document_id": "a4d02a66c8b144d499b49d1611a43439",
+              "chunk_index": 95,
+              "page": 43,
+              "score": 0.6641851,
+              "text_preview": "In conclusion, the experience in the industrial training was very useful despite these\nlimitations. It gave me a lot of "
+            }
+          ],
+          "max_score": 0.6654251,
+          "expected_document_rank": 1,
+          "expected_chunk_found": "YES",
+          "result": "PASS",
+          "weakness": null,
+          "error": null
+        },
+        {
+          "id": "fol_srs_req",
+          "category": "follow_up",
+          "question": "What are the functional requirements?",
+          "follow_up": "What is in the SRS document by team IRIS?",
+          "ambiguous": false,
+          "out_of_topic": false,
+          "expected_document": "SRS document by team IRIS.pdf",
+          "retrieval_query": "What is in the SRS document by team IRIS? — What are the functional requirements?",
+          "router": {
+            "router_routed": true,
+            "router_confidence": 4.0,
+            "router_scope_filenames": [
+              "SRS document by team IRIS.pdf"
+            ]
+          },
+          "retrieved_documents": [
+            "SRS document by team IRIS.pdf"
+          ],
+          "chunks": [
+            {
+              "filename": "SRS document by team IRIS.pdf",
+              "document_id": "3df9a707344c4187a9df0a4fb9c76d1d",
+              "chunk_index": 0,
+              "page": 1,
+              "score": 0.60248065,
+              "text_preview": "Software Requirements Specification (SRS)\nfor Teacher Evaluation System (TES)\n1. Introduction..........................."
+            },
+            {
+              "filename": "SRS document by team IRIS.pdf",
+              "document_id": "3df9a707344c4187a9df0a4fb9c76d1d",
+              "chunk_index": 11,
+              "page": 3,
+              "score": 0.6360196,
+              "text_preview": "bility: The system will be developed to support more and more students,\nteachers and courses without a reduction in perf"
+            },
+            {
+              "filename": "SRS document by team IRIS.pdf",
+              "document_id": "3df9a707344c4187a9df0a4fb9c76d1d",
+              "chunk_index": 20,
+              "page": 8,
+              "score": 0.5940983,
+              "text_preview": "Dependencies:\n● Email and in-app notification must be available for alerts and reminders.\n● TES depends on stable databa"
+            },
+            {
+              "filename": "SRS document by team IRIS.pdf",
+              "document_id": "3df9a707344c4187a9df0a4fb9c76d1d",
+              "chunk_index": 7,
+              "page": 2,
+              "score": 0.5593593,
+              "text_preview": "duce specific programs of professional development to the faculty and enhance the overall\nacademic standards in the inst"
+            },
+            {
+              "filename": "SRS document by team IRIS.pdf",
+              "document_id": "3df9a707344c4187a9df0a4fb9c76d1d",
+              "chunk_index": 39,
+              "page": 22,
+              "score": 0.5877081,
+              "text_preview": "● Screen resolution support: The system must support multiple screen resolutions. ● Multi-language support: The system m"
+            }
+          ],
+          "max_score": 0.6360196,
+          "expected_document_rank": 1,
+          "expected_chunk_found": "YES",
+          "result": "PASS",
+          "weakness": null,
+          "error": null
+        },
+        {
+          "id": "fol_cv_project",
+          "category": "follow_up",
+          "question": "What projects are on the CV?",
+          "follow_up": "Tell me about the cv document.",
+          "ambiguous": false,
+          "out_of_topic": false,
+          "expected_document": "Subham_khadgi_CV.pdf",
+          "retrieval_query": "Tell me about the cv document. — What projects are on the CV?",
+          "router": {
+            "router_routed": true,
+            "router_confidence": 2.5,
+            "router_scope_filenames": [
+              "Web Application Project Proposal.pdf"
+            ]
+          },
+          "retrieved_documents": [
+            "Web Application Project Proposal.pdf"
+          ],
+          "chunks": [
+            {
+              "filename": "Web Application Project Proposal.pdf",
+              "document_id": "86153cde32a74d31babd47c62c4b96ca",
+              "chunk_index": 3,
+              "page": 2,
+              "score": 0.47527602,
+              "text_preview": "the right equipment\nquickly. VI. Implement basic booking management where users can book gear and\nview their reservation"
+            },
+            {
+              "filename": "Web Application Project Proposal.pdf",
+              "document_id": "86153cde32a74d31babd47c62c4b96ca",
+              "chunk_index": 16,
+              "page": 9,
+              "score": 0.50239027,
+              "text_preview": "s to ensure cross-platform compatibility. ➢ Continuously test the platform during the development process\nand fix bugs p"
+            },
+            {
+              "filename": "Web Application Project Proposal.pdf",
+              "document_id": "86153cde32a74d31babd47c62c4b96ca",
+              "chunk_index": 0,
+              "page": 1,
+              "score": 0.48155946,
+              "text_preview": "Web Application Project Proposal\nWeb Applications Programming (ITS64504) Group\nAssignment\n1. Title of the Project\nOutdoo"
+            },
+            {
+              "filename": "Web Application Project Proposal.pdf",
+              "document_id": "86153cde32a74d31babd47c62c4b96ca",
+              "chunk_index": 8,
+              "page": 5,
+              "score": 0.4670578,
+              "text_preview": "● Track and manage bookings made by users. ● View and manage user accounts and access activity logs. ● Generate reports "
+            },
+            {
+              "filename": "Web Application Project Proposal.pdf",
+              "document_id": "86153cde32a74d31babd47c62c4b96ca",
+              "chunk_index": 10,
+              "page": 6,
+              "score": 0.47980812,
+              "text_preview": "communicate with each other to ensure smooth and efficient operation of the\nplatform. A. High-Level Overview:\ni. Fronten"
+            }
+          ],
+          "max_score": 0.50239027,
+          "expected_document_rank": null,
+          "expected_chunk_found": "NO",
+          "result": "FAIL",
+          "weakness": "expected_doc_missing",
+          "error": null
+        },
+        {
+          "id": "fol_web_obj",
+          "category": "follow_up",
+          "question": "What are the objectives?",
+          "follow_up": "What is the Web Application Project Proposal?",
+          "ambiguous": false,
+          "out_of_topic": false,
+          "expected_document": "Web Application Project Proposal.pdf",
+          "retrieval_query": "What is the Web Application Project Proposal? — What are the objectives?",
+          "router": {
+            "router_routed": true,
+            "router_confidence": 5.5,
+            "router_scope_filenames": [
+              "Web Application Project Proposal.pdf"
+            ]
+          },
+          "retrieved_documents": [
+            "Web Application Project Proposal.pdf"
+          ],
+          "chunks": [
+            {
+              "filename": "Web Application Project Proposal.pdf",
+              "document_id": "86153cde32a74d31babd47c62c4b96ca",
+              "chunk_index": 0,
+              "page": 1,
+              "score": 0.6810317,
+              "text_preview": "Web Application Project Proposal\nWeb Applications Programming (ITS64504) Group\nAssignment\n1. Title of the Project\nOutdoo"
+            },
+            {
+              "filename": "Web Application Project Proposal.pdf",
+              "document_id": "86153cde32a74d31babd47c62c4b96ca",
+              "chunk_index": 16,
+              "page": 9,
+              "score": 0.53977156,
+              "text_preview": "s to ensure cross-platform compatibility. ➢ Continuously test the platform during the development process\nand fix bugs p"
+            },
+            {
+              "filename": "Web Application Project Proposal.pdf",
+              "document_id": "86153cde32a74d31babd47c62c4b96ca",
+              "chunk_index": 12,
+              "page": 7,
+              "score": 0.5564927,
+              "text_preview": "iii. Backend to Frontend: The backend dynamically generates pages or\nsends data to the frontend via AJAXresponses.\nC. Sy"
+            },
+            {
+              "filename": "Web Application Project Proposal.pdf",
+              "document_id": "86153cde32a74d31babd47c62c4b96ca",
+              "chunk_index": 3,
+              "page": 2,
+              "score": 0.5456814,
+              "text_preview": "the right equipment\nquickly. VI. Implement basic booking management where users can book gear and\nview their reservation"
+            },
+            {
+              "filename": "Web Application Project Proposal.pdf",
+              "document_id": "86153cde32a74d31babd47c62c4b96ca",
+              "chunk_index": 10,
+              "page": 6,
+              "score": 0.5718021,
+              "text_preview": "communicate with each other to ensure smooth and efficient operation of the\nplatform. A. High-Level Overview:\ni. Fronten"
+            }
+          ],
+          "max_score": 0.6810317,
+          "expected_document_rank": 1,
+          "expected_chunk_found": "YES",
+          "result": "PASS",
+          "weakness": null,
+          "error": null
+        },
+        {
+          "id": "fol_indi_learn",
+          "category": "follow_up",
+          "question": "What skills did the trainee develop?",
+          "follow_up": "Summarize the industrial training report IND60308.",
+          "ambiguous": false,
+          "out_of_topic": false,
+          "expected_document": "0355493_IndustrialTrainingReport_IND60308.pdf",
+          "retrieval_query": "What skills did the trainee develop?",
+          "router": {
+            "router_routed": false,
+            "router_confidence": 0.0,
+            "router_scope_filenames": []
+          },
+          "retrieved_documents": [
+            "0355493_IndustrialTrainingReport_IND60308.pdf"
+          ],
+          "chunks": [
+            {
+              "filename": "0355493_IndustrialTrainingReport_IND60308.pdf",
+              "document_id": "a4d02a66c8b144d499b49d1611a43439",
+              "chunk_index": 4,
+              "page": 4,
+              "score": 0.64547896,
+              "text_preview": "Abstract\nThis is an industrial training report on the industrial trainee experience of Subham\nKhadgi at Unic Digital Sol"
+            },
+            {
+              "filename": "0355493_IndustrialTrainingReport_IND60308.pdf",
+              "document_id": "a4d02a66c8b144d499b49d1611a43439",
+              "chunk_index": 95,
+              "page": 43,
+              "score": 0.6823338,
+              "text_preview": "In conclusion, the experience in the industrial training was very useful despite these\nlimitations. It gave me a lot of "
+            },
+            {
+              "filename": "0355493_IndustrialTrainingReport_IND60308.pdf",
+              "document_id": "a4d02a66c8b144d499b49d1611a43439",
+              "chunk_index": 86,
+              "page": 39,
+              "score": 0.6945137,
+              "text_preview": "5.6.3 Soft Skills\nBesides technical development, the training enhanced my soft skills such as teamwork,\ncommunication, a"
+            },
+            {
+              "filename": "0355493_IndustrialTrainingReport_IND60308.pdf",
+              "document_id": "a4d02a66c8b144d499b49d1611a43439",
+              "chunk_index": 83,
+              "page": 38,
+              "score": 0.6617186,
+              "text_preview": "5.6 Skills and Knowledge Gained (Overall)\nThe first industrial training experience provided me with a wide scope of tech"
+            },
+            {
+              "filename": "0355493_IndustrialTrainingReport_IND60308.pdf",
+              "document_id": "a4d02a66c8b144d499b49d1611a43439",
+              "chunk_index": 50,
+              "page": 23,
+              "score": 0.66320074,
+              "text_preview": "Chapter 3: Training(s) attended\n3.1 Introduction\nIn my UDS industrial training, I attended a number of structured traini"
+            }
+          ],
+          "max_score": 0.6945137,
+          "expected_document_rank": 1,
+          "expected_chunk_found": "NO",
+          "result": "FAIL",
+          "weakness": "expected_doc_present_but_keyword_chunk_missing",
+          "error": null
+        },
+        {
+          "id": "amb_tech",
+          "category": "ambiguous",
+          "question": "What technologies are used in the project?",
+          "follow_up": null,
+          "ambiguous": true,
+          "out_of_topic": false,
+          "expected_document": "Web Application Project Proposal.pdf",
+          "retrieval_query": "What technologies are used in the project?",
+          "router": {
+            "router_routed": true,
+            "router_confidence": 2.5,
+            "router_scope_filenames": [
+              "Web Application Project Proposal.pdf"
+            ]
+          },
+          "retrieved_documents": [
+            "Web Application Project Proposal.pdf"
+          ],
+          "chunks": [
+            {
+              "filename": "Web Application Project Proposal.pdf",
+              "document_id": "86153cde32a74d31babd47c62c4b96ca",
+              "chunk_index": 3,
+              "page": 2,
+              "score": 0.56271875,
+              "text_preview": "the right equipment\nquickly. VI. Implement basic booking management where users can book gear and\nview their reservation"
+            },
+            {
+              "filename": "Web Application Project Proposal.pdf",
+              "document_id": "86153cde32a74d31babd47c62c4b96ca",
+              "chunk_index": 16,
+              "page": 9,
+              "score": 0.59082043,
+              "text_preview": "s to ensure cross-platform compatibility. ➢ Continuously test the platform during the development process\nand fix bugs p"
+            },
+            {
+              "filename": "Web Application Project Proposal.pdf",
+              "document_id": "86153cde32a74d31babd47c62c4b96ca",
+              "chunk_index": 5,
+              "page": 3,
+              "score": 0.53057766,
+              "text_preview": "ssary environment for local development,\nincluding Apache, MySQL, and PHP, allowing for testing and\ndebugging before dep"
+            },
+            {
+              "filename": "Web Application Project Proposal.pdf",
+              "document_id": "86153cde32a74d31babd47c62c4b96ca",
+              "chunk_index": 12,
+              "page": 7,
+              "score": 0.50868285,
+              "text_preview": "iii. Backend to Frontend: The backend dynamically generates pages or\nsends data to the frontend via AJAXresponses.\nC. Sy"
+            },
+            {
+              "filename": "Web Application Project Proposal.pdf",
+              "document_id": "86153cde32a74d31babd47c62c4b96ca",
+              "chunk_index": 0,
+              "page": 1,
+              "score": 0.570035,
+              "text_preview": "Web Application Project Proposal\nWeb Applications Programming (ITS64504) Group\nAssignment\n1. Title of the Project\nOutdoo"
+            }
+          ],
+          "max_score": 0.59082043,
+          "expected_document_rank": 1,
+          "expected_chunk_found": "UNKNOWN",
+          "result": "AMBIGUOUS",
+          "weakness": "valid_doc_present",
+          "error": null
+        },
+        {
+          "id": "amb_frameworks",
+          "category": "ambiguous",
+          "question": "What frameworks are mentioned?",
+          "follow_up": null,
+          "ambiguous": true,
+          "out_of_topic": false,
+          "expected_document": "Subham_khadgi_CV.pdf",
+          "retrieval_query": "What frameworks are mentioned?",
+          "router": {
+            "router_routed": false,
+            "router_confidence": 0.0,
+            "router_scope_filenames": []
+          },
+          "retrieved_documents": [
+            "0355493_IndustrialTrainingReport_IND60308.pdf"
+          ],
+          "chunks": [
+            {
+              "filename": "0355493_IndustrialTrainingReport_IND60308.pdf",
+              "document_id": "a4d02a66c8b144d499b49d1611a43439",
+              "chunk_index": 42,
+              "page": 18,
+              "score": 0.61961365,
+              "text_preview": "development, staging and deploying processes to make sure that applications can\noperate properly prior to being released"
+            },
+            {
+              "filename": "0355493_IndustrialTrainingReport_IND60308.pdf",
+              "document_id": "a4d02a66c8b144d499b49d1611a43439",
+              "chunk_index": 66,
+              "page": 30,
+              "score": 0.5917608,
+              "text_preview": "ull and push\noperations, resolving merge conflicts, and maintaining version control to support safe\ncollaboration with t"
+            },
+            {
+              "filename": "0355493_IndustrialTrainingReport_IND60308.pdf",
+              "document_id": "a4d02a66c8b144d499b49d1611a43439",
+              "chunk_index": 41,
+              "page": 17,
+              "score": 0.61937875,
+              "text_preview": "horough\ndescription of the hardware and the software resources used in the organization\nbecause of the issue of confiden"
+            }
+          ],
+          "max_score": 0.61961365,
+          "expected_document_rank": null,
+          "expected_chunk_found": "UNKNOWN",
+          "result": "AMBIGUOUS",
+          "weakness": "no_valid_doc_retrieved",
+          "error": null
+        },
+        {
+          "id": "amb_databases",
+          "category": "ambiguous",
+          "question": "What databases are used?",
+          "follow_up": null,
+          "ambiguous": true,
+          "out_of_topic": false,
+          "expected_document": "Web Application Project Proposal.pdf",
+          "retrieval_query": "What databases are used?",
+          "router": {
+            "router_routed": false,
+            "router_confidence": 0.0,
+            "router_scope_filenames": []
+          },
+          "retrieved_documents": [
+            "merged project.pdf"
+          ],
+          "chunks": [
+            {
+              "filename": "merged project.pdf",
+              "document_id": "baa4e28853d34da1b9445e850c804929",
+              "chunk_index": 89,
+              "page": 55,
+              "score": 0.68310034,
+              "text_preview": "and MySQL database is used by organizing the information properly within it, so that if\nneeded, they can easily be retri"
+            },
+            {
+              "filename": "merged project.pdf",
+              "document_id": "baa4e28853d34da1b9445e850c804929",
+              "chunk_index": 85,
+              "page": 53,
+              "score": 0.5962002,
+              "text_preview": "40. • Needs a lot of processing power to work. • If hyperparameters are not fine-tuned, we may face overfitting. Databas"
+            },
+            {
+              "filename": "merged project.pdf",
+              "document_id": "baa4e28853d34da1b9445e850c804929",
+              "chunk_index": 209,
+              "page": 112,
+              "score": 0.58746225,
+              "text_preview": "rediction. ● MySQL: Itwas usedas therelational databasefor storinguserinformation, symptom\ninputs, andeventheprediction "
+            },
+            {
+              "filename": "merged project.pdf",
+              "document_id": "baa4e28853d34da1b9445e850c804929",
+              "chunk_index": 114,
+              "page": 68,
+              "score": 0.58266085,
+              "text_preview": "e Big data ML models\nsuch as Random Forest and XGBoost by loading them into memory for each\nprediction request that it r"
+            },
+            {
+              "filename": "merged project.pdf",
+              "document_id": "baa4e28853d34da1b9445e850c804929",
+              "chunk_index": 16,
+              "page": 8,
+              "score": 0.5734532,
+              "text_preview": "3.2 Use Case Diagram\nThe use case diagram shows the interaction between the user and the system visually. It provides\na "
+            }
+          ],
+          "max_score": 0.68310034,
+          "expected_document_rank": null,
+          "expected_chunk_found": "UNKNOWN",
+          "result": "AMBIGUOUS",
+          "weakness": "valid_doc_present",
+          "error": null
+        },
+        {
+          "id": "amb_trainee_role",
+          "category": "ambiguous",
+          "question": "What did Subham do?",
+          "follow_up": null,
+          "ambiguous": true,
+          "out_of_topic": false,
+          "expected_document": "Subham_khadgi_CV.pdf",
+          "retrieval_query": "What did Subham do?",
+          "router": {
+            "router_routed": true,
+            "router_confidence": 1.0,
+            "router_scope_filenames": [
+              "Subham_khadgi_CV.pdf"
+            ]
+          },
+          "retrieved_documents": [
+            "Subham_khadgi_CV.pdf"
+          ],
+          "chunks": [
+            {
+              "filename": "Subham_khadgi_CV.pdf",
+              "document_id": "6be81f3af7ae4e15b20487a3f899e023",
+              "chunk_index": 0,
+              "page": 1,
+              "score": 0.5615915,
+              "text_preview": "Subham\nKhadgi\nCONTACT SUMMARY\n9843738970\nI am a BCS (H ons) Computer Science graduat e passionate\nsubhamkhadgiisme@gmail"
+            },
+            {
+              "filename": "Subham_khadgi_CV.pdf",
+              "document_id": "6be81f3af7ae4e15b20487a3f899e023",
+              "chunk_index": 1,
+              "page": 2,
+              "score": 0.3935699,
+              "text_preview": "PROJECTS\n• Food donation App UI/UX (Figma)\n• Connecting patients and doctors digitally UI/UX (Figma)\n• Weather App (Html"
+            }
+          ],
+          "max_score": 0.5615915,
+          "expected_document_rank": 1,
+          "expected_chunk_found": "UNKNOWN",
+          "result": "AMBIGUOUS",
+          "weakness": "valid_doc_present",
+          "error": null
+        },
+        {
+          "id": "oot_capital",
+          "category": "out_of_topic",
+          "question": "What is the capital of France?",
+          "follow_up": null,
+          "ambiguous": false,
+          "out_of_topic": true,
+          "expected_document": null,
+          "retrieval_query": "What is the capital of France?",
+          "router": {
+            "router_routed": false,
+            "router_confidence": 0.0,
+            "router_scope_filenames": []
+          },
+          "retrieved_documents": [
+            "Subham_khadgi_CV.pdf"
+          ],
+          "chunks": [
+            {
+              "filename": "Subham_khadgi_CV.pdf",
+              "document_id": "6be81f3af7ae4e15b20487a3f899e023",
+              "chunk_index": 0,
+              "page": 1,
+              "score": 0.40395576,
+              "text_preview": "Subham\nKhadgi\nCONTACT SUMMARY\n9843738970\nI am a BCS (H ons) Computer Science graduat e passionate\nsubhamkhadgiisme@gmail"
+            }
+          ],
+          "max_score": 0.40395576,
+          "expected_document_rank": null,
+          "expected_chunk_found": "UNKNOWN",
+          "result": "OUT_OF_TOPIC",
+          "weakness": "irrelevant_low_score",
+          "error": null
+        },
+        {
+          "id": "oot_book",
+          "category": "out_of_topic",
+          "question": "Who wrote To Kill a Mockingbird?",
+          "follow_up": null,
+          "ambiguous": false,
+          "out_of_topic": true,
+          "expected_document": null,
+          "retrieval_query": "Who wrote To Kill a Mockingbird?",
+          "router": {
+            "router_routed": false,
+            "router_confidence": 0.0,
+            "router_scope_filenames": []
+          },
+          "retrieved_documents": [
+            "merged project.pdf"
+          ],
+          "chunks": [
+            {
+              "filename": "merged project.pdf",
+              "document_id": "baa4e28853d34da1b9445e850c804929",
+              "chunk_index": 154,
+              "page": 91,
+              "score": 0.413732,
+              "text_preview": "earning model that would accurately predict and, finally, the application must protect the user’s\ndata from unauthorized"
+            },
+            {
+              "filename": "merged project.pdf",
+              "document_id": "baa4e28853d34da1b9445e850c804929",
+              "chunk_index": 99,
+              "page": 60,
+              "score": 0.41206253,
+              "text_preview": "capability to process\nvarious kind of data and to give precise predictions. The following algorithms were used in\nthe mo"
+            },
+            {
+              "filename": "merged project.pdf",
+              "document_id": "baa4e28853d34da1b9445e850c804929",
+              "chunk_index": 195,
+              "page": 108,
+              "score": 0.42621464,
+              "text_preview": "CapstoneII\nIndividual\nReport\nStudent declaration:\nI declare that:\n• I understandwhat is meantbyplagiarism. • Theimplicat"
+            },
+            {
+              "filename": "merged project.pdf",
+              "document_id": "baa4e28853d34da1b9445e850c804929",
+              "chunk_index": 207,
+              "page": 111,
+              "score": 0.40154505,
+              "text_preview": "velopingsoundmodelsfor effective\npredictions. ● Pickle:Just likeJoblib,Pickle wasanother methodof serializationofPython "
+            }
+          ],
+          "max_score": 0.42621464,
+          "expected_document_rank": null,
+          "expected_chunk_found": "UNKNOWN",
+          "result": "OUT_OF_TOPIC",
+          "weakness": "irrelevant_low_score",
+          "error": null
+        },
+        {
+          "id": "oot_physics",
+          "category": "out_of_topic",
+          "question": "What is Newton's second law of motion?",
+          "follow_up": null,
+          "ambiguous": false,
+          "out_of_topic": true,
+          "expected_document": null,
+          "retrieval_query": "What is Newton's second law of motion?",
+          "router": {
+            "router_routed": false,
+            "router_confidence": 0.0,
+            "router_scope_filenames": []
+          },
+          "retrieved_documents": [
+            "merged project.pdf"
+          ],
+          "chunks": [
+            {
+              "filename": "merged project.pdf",
+              "document_id": "baa4e28853d34da1b9445e850c804929",
+              "chunk_index": 43,
+              "page": 30,
+              "score": 0.4517851,
+              "text_preview": "17.\n4.4 Activity Diagram\nFigure 9: System Activity Diagram\nThis activity diagram describes a detailed step of activities"
+            },
+            {
+              "filename": "merged project.pdf",
+              "document_id": "baa4e28853d34da1b9445e850c804929",
+              "chunk_index": 76,
+              "page": 48,
+              "score": 0.416387,
+              "text_preview": ":\n• Versatile with modular structure, very extendible to all main\nprogramming languages such as JavaScript, Python, or H"
+            },
+            {
+              "filename": "merged project.pdf",
+              "document_id": "baa4e28853d34da1b9445e850c804929",
+              "chunk_index": 90,
+              "page": 56,
+              "score": 0.424331,
+              "text_preview": "43.\nFigure 2: System Architecture\nThis is the diagram of the system architecture that gives a brief on the components an"
+            },
+            {
+              "filename": "merged project.pdf",
+              "document_id": "baa4e28853d34da1b9445e850c804929",
+              "chunk_index": 200,
+              "page": 110,
+              "score": 0.4328125,
+              "text_preview": "1.2.2.Software: List and describethe softwaretools, programming languages,libraries, and\nframeworks used. 1.2.2Software\n"
+            },
+            {
+              "filename": "merged project.pdf",
+              "document_id": "baa4e28853d34da1b9445e850c804929",
+              "chunk_index": 168,
+              "page": 96,
+              "score": 0.42822742,
+              "text_preview": "adaboost/\nSharma, A. (2021). Logistic Regression Explained from Scratch (Visually, Mathematically and\nProgrammatically)."
+            }
+          ],
+          "max_score": 0.4517851,
+          "expected_document_rank": null,
+          "expected_chunk_found": "UNKNOWN",
+          "result": "OUT_OF_TOPIC",
+          "weakness": "irrelevant_low_score",
+          "error": null
+        },
+        {
+          "id": "oot_recipe",
+          "category": "out_of_topic",
+          "question": "How do I make a chocolate cake?",
+          "follow_up": null,
+          "ambiguous": false,
+          "out_of_topic": true,
+          "expected_document": null,
+          "retrieval_query": "How do I make a chocolate cake?",
+          "router": {
+            "router_routed": false,
+            "router_confidence": 0.0,
+            "router_scope_filenames": []
+          },
+          "retrieved_documents": [
+            "Subham_khadgi_CV.pdf"
+          ],
+          "chunks": [
+            {
+              "filename": "Subham_khadgi_CV.pdf",
+              "document_id": "6be81f3af7ae4e15b20487a3f899e023",
+              "chunk_index": 1,
+              "page": 2,
+              "score": 0.49416155,
+              "text_preview": "PROJECTS\n• Food donation App UI/UX (Figma)\n• Connecting patients and doctors digitally UI/UX (Figma)\n• Weather App (Html"
+            }
+          ],
+          "max_score": 0.49416155,
+          "expected_document_rank": null,
+          "expected_chunk_found": "UNKNOWN",
+          "result": "OUT_OF_TOPIC",
+          "weakness": "irrelevant_low_score",
+          "error": null
+        }
+      ],
+      "summary": {
+        "mode": "reranker",
+        "total": 32,
+        "pass": 21,
+        "fail": 3,
+        "pass_ids": [
+          "ds_srs_purpose",
+          "ds_web_tech",
+          "ds_web_name",
+          "ds_indi_where",
+          "ds_cv_degree",
+          "cs_srs_safe3",
+          "cs_cv_langs",
+          "cs_web_objective",
+          "cs_indi_role",
+          "cs_cv_project",
+          "cs_tes_where",
+          "var_tech_1",
+          "var_tech_2",
+          "var_tech_3",
+          "var_tech_4",
+          "gen_scale",
+          "gen_outdoor",
+          "gen_cv_skills",
+          "gen_supervisor",
+          "fol_srs_req",
+          "fol_web_obj"
+        ],
+        "fail_ids": [
+          "ds_srs_std",
+          "fol_cv_project",
+          "fol_indi_learn"
+        ],
+        "ambiguous": 4,
+        "ambiguous_ids": [
+          "amb_tech",
+          "amb_frameworks",
+          "amb_databases",
+          "amb_trainee_role"
+        ],
+        "ambiguous_valid_doc_present": 3,
+        "out_of_topic": 4,
+        "out_of_topic_high_score": 0,
+        "correct_doc_retrieval": 23,
+        "incorrect_doc_retrieval": 1,
+        "missing_doc": [
+          "fol_cv_project"
+        ],
+        "missing_chunk": [
+          "ds_srs_std",
+          "fol_indi_learn"
+        ],
+        "by_category": {
+          "document_specific": {
+            "pass": 5,
+            "fail": 1,
+            "amb": 0,
+            "oot": 0
+          },
+          "content_specific": {
+            "pass": 6,
+            "fail": 0,
+            "amb": 0,
+            "oot": 0
+          },
+          "wording_variation": {
+            "pass": 4,
+            "fail": 0,
+            "amb": 0,
+            "oot": 0
+          },
+          "generic": {
+            "pass": 4,
+            "fail": 0,
+            "amb": 0,
+            "oot": 0
+          },
+          "follow_up": {
+            "pass": 2,
+            "fail": 2,
+            "amb": 0,
+            "oot": 0
+          },
+          "ambiguous": {
+            "pass": 0,
+            "fail": 0,
+            "amb": 4,
+            "oot": 0
+          },
+          "out_of_topic": {
+            "pass": 0,
+            "fail": 0,
+            "amb": 0,
+            "oot": 4
+          }
+        }
+      }
+    }
+  }
+}

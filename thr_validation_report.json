@@ -1,0 +1,766 @@
+{
+  "srs_overview": {
+    "case_id": "srs_overview",
+    "question": "What is in the SRS document by team IRIS?",
+    "follow_up": null,
+    "retrieval_query": "What is in the SRS document by team IRIS?",
+    "router_routed": true,
+    "router_confidence": 4.0,
+    "router_scope_filenames": [
+      "SRS document by team IRIS.pdf"
+    ],
+    "sources": [
+      "SRS document by team IRIS.pdf"
+    ],
+    "per_chunk": [
+      [
+        "SRS document by team IRIS.pdf",
+        3,
+        0.59479594
+      ],
+      [
+        "SRS document by team IRIS.pdf",
+        1,
+        0.5308488
+      ],
+      [
+        "SRS document by team IRIS.pdf",
+        23,
+        0.51497436
+      ]
+    ],
+    "max_score": 0.59479594,
+    "thresholds": {
+      "0.6": {
+        "injected": false,
+        "mode": "NO_CONTEXT",
+        "answer": "The SRS (Software Requirements Specification) document by Team IRIS is a detailed description of the software requirements for the IRIS (Intelligent Risk Information System) project.",
+        "citation_count": 0,
+        "citation_sources": []
+      },
+      "0.55": {
+        "injected": true,
+        "mode": "WITH_CONTEXT",
+        "answer": "The SRS document by team IRIS mentions the following:\n\n* The system will be developed to support more students, teachers, and courses without a reduction in performance.\n* It references IEEE830-1998 SRS Standard, Institutional Privacy Policies, and WCAG2.1 Accessibility Standards.\n\nAdditionally, the document contains a Software Requirements Specification (SRS) for the Teacher Evaluation System (TES), which includes:\n\n* Introduction* Purpose* Document Conventions* Intended Audience and Reading Suggestions* Project Scope* ReferencesFurthermore, the document lists four ID Requirements for the system:\n\n* SAFE-1: Data integrity & No duplicate submissions; idempotency and retry simulations* SAFE-2: Backups & restore: Automated daily backups, retention, and restore drills* SAFE-3: Disaster recovery: RPO ≤24 h, RTO ≤4 h, and failover exercise evidence* SAFE-4: Abuse & content moderation: Profanity/PII flagging, Rule tests, and manual QA moderation* SAFE-5: Rate limiting & CAPTCHA: Security test, traffic anti-automation, and replay limits* SAFE-6: Graceful degradation: Read-only mode, Chaos testing, and queued writes resume",
+        "citation_count": 1,
+        "citation_sources": [
+          "SRS document by team IRIS.pdf"
+        ]
+      }
+    },
+    "error": null
+  },
+  "industrial_report": {
+    "case_id": "industrial_report",
+    "question": "Summarize the industrial training report IND60308.",
+    "follow_up": null,
+    "retrieval_query": "Summarize the industrial training report IND60308.",
+    "router_routed": true,
+    "router_confidence": 1.0,
+    "router_scope_filenames": [
+      "0355493_IndustrialTrainingReport_IND60308.pdf"
+    ],
+    "sources": [
+      "0355493_IndustrialTrainingReport_IND60308.pdf"
+    ],
+    "per_chunk": [
+      [
+        "0355493_IndustrialTrainingReport_IND60308.pdf",
+        2,
+        0.72016966
+      ],
+      [
+        "0355493_IndustrialTrainingReport_IND60308.pdf",
+        1,
+        0.68294585
+      ],
+      [
+        "0355493_IndustrialTrainingReport_IND60308.pdf",
+        24,
+        0.6795217
+      ]
+    ],
+    "max_score": 0.72016966,
+    "thresholds": {
+      "0.6": {
+        "injected": true,
+        "mode": "WITH_CONTEXT",
+        "answer": "Here is a summary of the industrial training report IND60308:\n\nThe report is a partial fulfillment of the course requirements for the Bachelor of Computer Science (Hons) program. The industrial training was conducted at Unic Digital Solution (UDS) under the supervision of Dipshan Pokhrel.\n\nThe training experience helped the trainee (Subham Khadgi) gain knowledge of industry standards, best practices, and the importance of effective communication and team building. The trainee also developed skills in web development, problem-solving, time management, and adapting to a real-life job situation.\n\nThe report highlights the critical role the industrial training played in preparing the trainee to work effectively as a frontend developer and gaining insight into professional software development practices.",
+        "citation_count": 1,
+        "citation_sources": [
+          "0355493_IndustrialTrainingReport_IND60308.pdf"
+        ]
+      },
+      "0.55": {
+        "injected": true,
+        "mode": "WITH_CONTEXT",
+        "answer": "Here is a summary of the industrial training report IND60308:\n\nThe report is a partial fulfillment of the course requirements for the Bachelor of Computer Science (Hons) program. The industrial training was conducted at Unic Digital Solution (UDS) under the supervision of Dipshan Pokhrel.\n\nThe training experience helped the trainee (Subham Khadgi) gain knowledge of industry standards, best practices, and the importance of effective communication and team building. The trainee also developed skills in web development, problem-solving, time management, and adapting to a real-life job situation.\n\nThe report highlights the critical role the industrial training played in preparing the trainee to work effectively as a frontend developer and gaining insight into professional software development practices.",
+        "citation_count": 1,
+        "citation_sources": [
+          "0355493_IndustrialTrainingReport_IND60308.pdf"
+        ]
+      }
+    },
+    "error": null
+  },
+  "web_proposal": {
+    "case_id": "web_proposal",
+    "question": "What are the objectives of the Web Application Project Proposal?",
+    "follow_up": null,
+    "retrieval_query": "What are the objectives of the Web Application Project Proposal?",
+    "router_routed": true,
+    "router_confidence": 5.5,
+    "router_scope_filenames": [
+      "Web Application Project Proposal.pdf"
+    ],
+    "sources": [
+      "Web Application Project Proposal.pdf"
+    ],
+    "per_chunk": [
+      [
+        "Web Application Project Proposal.pdf",
+        1,
+        0.6760153
+      ],
+      [
+        "Web Application Project Proposal.pdf",
+        6,
+        0.5586889
+      ],
+      [
+        "Web Application Project Proposal.pdf",
+        7,
+        0.5516794
+      ]
+    ],
+    "max_score": 0.6760153,
+    "thresholds": {
+      "0.6": {
+        "injected": true,
+        "mode": "WITH_CONTEXT",
+        "answer": "The objectives of the Web Application Project Proposal are:\n\n1. To create a web-based platform for renting and managing outdoor equipment, called Outdoor Gear Hub.\n2. To provide a centralized, digital solution for the outdoor gear rental market in Nepal.\n3. To enable users to browse, book, and manage gear rentals.\n4. To provide administrators with efficient tracking of inventory, availability, and bookings.\n5. To ensure a scalable and efficient system by separating concerns between frontend, backend, and database.\n\nThese objectives are outlined in the Introduction & Problem Statement, High-Level Overview, and System Flow sections of the proposal.",
+        "citation_count": 1,
+        "citation_sources": [
+          "Web Application Project Proposal.pdf"
+        ]
+      },
+      "0.55": {
+        "injected": true,
+        "mode": "WITH_CONTEXT",
+        "answer": "The objectives of the Web Application Project Proposal are:\n\n1. To create a web-based platform for renting and managing outdoor equipment, called Outdoor Gear Hub.\n2. To provide a centralized, digital solution for the outdoor gear rental market in Nepal.\n3. To enable users to browse, book, and manage gear rentals.\n4. To provide administrators with efficient tracking of inventory, availability, and bookings.\n5. To ensure a scalable and efficient system by separating concerns between frontend, backend, and database.\n\nThese objectives are outlined in the Introduction & Problem Statement, High-Level Overview, and System Flow sections of the proposal.",
+        "citation_count": 1,
+        "citation_sources": [
+          "Web Application Project Proposal.pdf"
+        ]
+      }
+    },
+    "error": null
+  },
+  "cv_summary": {
+    "case_id": "cv_summary",
+    "question": "What is on Subham Khadgi's CV?",
+    "follow_up": null,
+    "retrieval_query": "What is on Subham Khadgi's CV?",
+    "router_routed": true,
+    "router_confidence": 4.5,
+    "router_scope_filenames": [
+      "Subham_khadgi_CV.pdf"
+    ],
+    "sources": [
+      "Subham_khadgi_CV.pdf"
+    ],
+    "per_chunk": [
+      [
+        "Subham_khadgi_CV.pdf",
+        1,
+        0.6546222
+      ],
+      [
+        "Subham_khadgi_CV.pdf",
+        2,
+        0.47438592
+      ]
+    ],
+    "max_score": 0.6546222,
+    "thresholds": {
+      "0.6": {
+        "injected": true,
+        "mode": "WITH_CONTEXT",
+        "answer": "Here's the factual information from Subham Khadgi's CV:\n\n**Contact Information**\n\n- Subham Khadgi-9843738970- subhamkhadgiisme@gmail.com- Kathmandu, Nepal**Summary**\n\nI am a BCS (Hons) Computer Science graduate passionate about technology, innovation, and customer satisfaction. My skills include artificial intelligence, SQL, Python, UI/UX design, and effective time management and can work under pressure.\n\n**Skills**\n\n- Language & Programming:\n - Python - HTML - CSS - JavaScript - React- Data Base:\n - Mysql- Other Skills:\n - Figma - Adobe Illustrator - AI and Machine Learning - VS Code - Microsoft Office - Canva**Projects**\n\n- Food donation App UI/UX (Figma)\n- Connecting patients and doctors digitally UI/UX (Figma)\n- Weather App (Html, CSS, JavaScript)\n- QR Code Generator (HTML, CSS, JavaScript)\n- To-Do List (HTML, CSS, JavaScript)\n- Team Project: Web-based Application for predicting diseases based on symptoms and personalized Medicine Recommendations using Machine Learning",
+        "citation_count": 2,
+        "citation_sources": [
+          "Subham_khadgi_CV.pdf",
+          "Subham_khadgi_CV.pdf"
+        ]
+      },
+      "0.55": {
+        "injected": true,
+        "mode": "WITH_CONTEXT",
+        "answer": "Here's the factual information from Subham Khadgi's CV:\n\n**Contact Information**\n\n- Subham Khadgi-9843738970- subhamkhadgiisme@gmail.com- Kathmandu, Nepal**Summary**\n\nI am a BCS (Hons) Computer Science graduate passionate about technology, innovation, and customer satisfaction. My skills include artificial intelligence, SQL, Python, UI/UX design, and effective time management and can work under pressure.\n\n**Skills**\n\n- Language & Programming:\n - Python - HTML - CSS - JavaScript - React- Data Base:\n - Mysql- Other Skills:\n - Figma - Adobe Illustrator - AI and Machine Learning - VS Code - Microsoft Office - Canva**Projects**\n\n- Food donation App UI/UX (Figma)\n- Connecting patients and doctors digitally UI/UX (Figma)\n- Weather App (Html, CSS, JavaScript)\n- QR Code Generator (HTML, CSS, JavaScript)\n- To-Do List (HTML, CSS, JavaScript)\n- Team Project: Web-based Application for predicting diseases based on symptoms and personalized Medicine Recommendations using Machine Learning",
+        "citation_count": 2,
+        "citation_sources": [
+          "Subham_khadgi_CV.pdf",
+          "Subham_khadgi_CV.pdf"
+        ]
+      }
+    },
+    "error": null
+  },
+  "merged_proposal": {
+    "case_id": "merged_proposal",
+    "question": "What is in the merged project document?",
+    "follow_up": null,
+    "retrieval_query": "What is in the merged project document?",
+    "router_routed": true,
+    "router_confidence": 2.5,
+    "router_scope_filenames": [
+      "Web Application Project Proposal.pdf"
+    ],
+    "sources": [
+      "Web Application Project Proposal.pdf"
+    ],
+    "per_chunk": [
+      [
+        "Web Application Project Proposal.pdf",
+        9,
+        0.5097056
+      ],
+      [
+        "Web Application Project Proposal.pdf",
+        1,
+        0.48174694
+      ],
+      [
+        "Web Application Project Proposal.pdf",
+        6,
+        0.47023314
+      ]
+    ],
+    "max_score": 0.5097056,
+    "thresholds": {
+      "0.6": {
+        "injected": false,
+        "mode": "NO_CONTEXT",
+        "answer": "The merged project document typically includes all the relevant details and information from the separate project documents of the merging parties. This may include, but is not limited to:\n\n* Project scope and objectives* Project schedule and timeline* Resource allocation and assignments* Budget and financial information* Risks and mitigation strategies* Dependencies and critical path activities* Communication and stakeholder management plans* Change management and issue resolution processesThe merged project document serves as a single, unified source of truth for the project, providing a clear understanding of the project's overall direction, scope, and goals.",
+        "citation_count": 0,
+        "citation_sources": []
+      },
+      "0.55": {
+        "injected": false,
+        "mode": "NO_CONTEXT",
+        "answer": "The merged project document typically includes all the relevant details and information from the separate project documents of the merging parties. This may include, but is not limited to:\n\n* Project scope and objectives* Project schedule and timeline* Resource allocation and assignments* Budget and financial information* Risks and mitigation strategies* Dependencies and critical path activities* Communication and stakeholder management plans* Change management and issue resolution processesThe merged project document serves as a single, unified source of truth for the project, providing a clear understanding of the project's overall direction, scope, and goals.",
+        "citation_count": 0,
+        "citation_sources": []
+      }
+    },
+    "error": null
+  },
+  "cv_alias": {
+    "case_id": "cv_alias",
+    "question": "Tell me about the cv document.",
+    "follow_up": null,
+    "retrieval_query": "Tell me about the cv document.",
+    "router_routed": true,
+    "router_confidence": 2.5,
+    "router_scope_filenames": [
+      "Subham_khadgi_CV.pdf"
+    ],
+    "sources": [
+      "Subham_khadgi_CV.pdf"
+    ],
+    "per_chunk": [
+      [
+        "Subham_khadgi_CV.pdf",
+        2,
+        0.47002882
+      ],
+      [
+        "Subham_khadgi_CV.pdf",
+        1,
+        0.43967193
+      ]
+    ],
+    "max_score": 0.47002882,
+    "thresholds": {
+      "0.6": {
+        "injected": false,
+        "mode": "NO_CONTEXT",
+        "answer": "A CV (Curriculum Vitae) is a document that summarizes a person's education, work experience, skills, and achievements. It is typically used to apply for jobs, academic programs, or research opportunities. A well-structured CV should include:\n\n1. Contact information (name, email, phone number, and LinkedIn profile)\n2. Professional summary or objective statement3. Education (degrees, certifications, and relevant courses)\n4. Work experience (job titles, companies, dates, and achievements)\n5. Skills (technical, language, and soft skills)\n6. Achievements (awards, publications, presentations, and patents)\n7. Volunteer or extracurricular activities8. Professional memberships or certificationsThe purpose of a CV is to showcase a person's qualifications, expertise, and accomplishments to potential employers, academics, or collaborators.",
+        "citation_count": 0,
+        "citation_sources": []
+      },
+      "0.55": {
+        "injected": false,
+        "mode": "NO_CONTEXT",
+        "answer": "A CV (Curriculum Vitae) is a document that summarizes a person's education, work experience, skills, and achievements. It is typically used to apply for jobs, academic programs, or research opportunities. A well-structured CV should include:\n\n1. Contact information (name, email, phone number, and LinkedIn profile)\n2. Professional summary or objective statement3. Education (degrees, certifications, and relevant courses)\n4. Work experience (job titles, companies, dates, and achievements)\n5. Skills (technical, language, and soft skills)\n6. Achievements (awards, publications, presentations, and patents)\n7. Volunteer or extracurricular activities8. Professional memberships or certificationsThe purpose of a CV is to showcase a person's qualifications, expertise, and accomplishments to potential employers, academics, or collaborators.",
+        "citation_count": 0,
+        "citation_sources": []
+      }
+    },
+    "error": null
+  },
+  "srs_alias": {
+    "case_id": "srs_alias",
+    "question": "Tell me about the SRS document.",
+    "follow_up": null,
+    "retrieval_query": "Tell me about the SRS document.",
+    "router_routed": true,
+    "router_confidence": 1.0,
+    "router_scope_filenames": [
+      "SRS document by team IRIS.pdf"
+    ],
+    "sources": [
+      "SRS document by team IRIS.pdf"
+    ],
+    "per_chunk": [
+      [
+        "SRS document by team IRIS.pdf",
+        3,
+        0.5968107
+      ],
+      [
+        "SRS document by team IRIS.pdf",
+        1,
+        0.56653404
+      ],
+      [
+        "SRS document by team IRIS.pdf",
+        30,
+        0.5341948
+      ]
+    ],
+    "max_score": 0.5968107,
+    "thresholds": {
+      "0.6": {
+        "injected": false,
+        "mode": "NO_CONTEXT",
+        "answer": "The SRS (Software Requirements Specification) document is a formal description of the features and behaviors of a software system. It outlines the functional and non-functional requirements of the system, serving as a blueprint for the development team.\n\nTypically, an SRS document includes:\n\n1. Introduction: Overview of the system and its purpose.\n2. Scope: Description of the system's boundaries and what is included.\n3. Glossary: Definitions of key terms and acronyms used in the document.\n4. Functional Requirements: Statements of what the system must do, including user interactions, system behaviors, and processing steps.\n5. Non-Functional Requirements: Statements of how the system must perform, including performance, security, usability, and reliability expectations.\n6. Assumptions and Dependencies: Conditions that must be true for the system to function as intended.\n7. Constraints: Limitations or restrictions that must be considered during development.\n8. References: Citations to external sources, such as laws, regulations, or industry standards.\n\nThe SRS document serves as a foundation for the software development process, ensuring that all stakeholders have a shared understanding of the system's requirements.",
+        "citation_count": 0,
+        "citation_sources": []
+      },
+      "0.55": {
+        "injected": true,
+        "mode": "WITH_CONTEXT",
+        "answer": "The SRS (Software Requirements Specification) document is titled \"Software Requirements Specification for Teacher Evaluation System (TES)\" and has three pages.The first page (Page1) provides an introduction to the document, including its purpose, conventions, intended audience, and project scope. The references mentioned are the IEEE830-1998 SRS Standard, Institutional Privacy Policies, and WCAG2.1 Accessibility Standards.\n\nThe second page (Page3) discusses the scalability of the system, stating that it will support more students, teachers, and courses without a reduction in performance.\n\nThe third page (Page30) refers to a state diagram representing the lifecycle of a survey in the Teacher Evaluation System (TES), which starts from creation by the Admin and proceeds through publishing, student evaluation, submission, closure, and final analysis.",
+        "citation_count": 0,
+        "citation_sources": []
+      }
+    },
+    "error": null
+  },
+  "industrial_alias": {
+    "case_id": "industrial_alias",
+    "question": "What is the industrial training report about?",
+    "follow_up": null,
+    "retrieval_query": "What is the industrial training report about?",
+    "router_routed": false,
+    "router_confidence": 0.0,
+    "router_scope_filenames": [],
+    "sources": [
+      "0355493_IndustrialTrainingReport_IND60308.pdf"
+    ],
+    "per_chunk": [
+      [
+        "0355493_IndustrialTrainingReport_IND60308.pdf",
+        24,
+        0.67777836
+      ],
+      [
+        "0355493_IndustrialTrainingReport_IND60308.pdf",
+        34,
+        0.6640403
+      ],
+      [
+        "0355493_IndustrialTrainingReport_IND60308.pdf",
+        43,
+        0.6464542
+      ]
+    ],
+    "max_score": 0.67777836,
+    "thresholds": {
+      "0.6": {
+        "injected": true,
+        "mode": "WITH_CONTEXT",
+        "answer": "The industrial training report is about the author's experience and learning outcomes from an industrial training program. The report highlights the author's knowledge gained in the industry standards, best practices, and the role of effective communication and team building. Additionally, it discusses the author's reflections on the learning results and the role of the company's support during the internship.",
+        "citation_count": 2,
+        "citation_sources": [
+          "0355493_IndustrialTrainingReport_IND60308.pdf",
+          "0355493_IndustrialTrainingReport_IND60308.pdf"
+        ]
+      },
+      "0.55": {
+        "injected": true,
+        "mode": "WITH_CONTEXT",
+        "answer": "The industrial training report is about the author's experience and learning outcomes from an industrial training program. The report highlights the author's knowledge gained in the industry standards, best practices, and the role of effective communication and team building. Additionally, it discusses the author's reflections on the learning results and the role of the company's support during the internship.",
+        "citation_count": 2,
+        "citation_sources": [
+          "0355493_IndustrialTrainingReport_IND60308.pdf",
+          "0355493_IndustrialTrainingReport_IND60308.pdf"
+        ]
+      }
+    },
+    "error": null
+  },
+  "company_name": {
+    "case_id": "company_name",
+    "question": "What does the Company Name document contain?",
+    "follow_up": null,
+    "retrieval_query": "What does the Company Name document contain?",
+    "router_routed": true,
+    "router_confidence": 2.0,
+    "router_scope_filenames": [
+      "Company Name.pdf"
+    ],
+    "sources": [
+      "Company Name.pdf"
+    ],
+    "per_chunk": [
+      [
+        "Company Name.pdf",
+        1,
+        0.5118048
+      ]
+    ],
+    "max_score": 0.5118048,
+    "thresholds": {
+      "0.6": {
+        "injected": false,
+        "mode": "NO_CONTEXT",
+        "answer": "The Company Name document typically contains the official name of the company, also known as the trade name or firm name. This document also outlines the company's structure, ownership, and legal status, as well as any relevant trademarks or brand names.",
+        "citation_count": 0,
+        "citation_sources": []
+      },
+      "0.55": {
+        "injected": false,
+        "mode": "NO_CONTEXT",
+        "answer": "The Company Name document typically contains the official name of the company, also known as the trade name or firm name. This document also outlines the company's structure, ownership, and legal status, as well as any relevant trademarks or brand names.",
+        "citation_count": 0,
+        "citation_sources": []
+      }
+    },
+    "error": null
+  },
+  "functional_reqs": {
+    "case_id": "functional_reqs",
+    "question": "What are the functional requirements?",
+    "follow_up": null,
+    "retrieval_query": "What are the functional requirements?",
+    "router_routed": false,
+    "router_confidence": 0.0,
+    "router_scope_filenames": [],
+    "sources": [
+      "merged project.pdf"
+    ],
+    "per_chunk": [
+      [
+        "merged project.pdf",
+        7,
+        0.7435446
+      ]
+    ],
+    "max_score": 0.7435446,
+    "thresholds": {
+      "0.6": {
+        "injected": true,
+        "mode": "WITH_CONTEXT",
+        "answer": "Here are the functional requirements:\n\n- User recognition and authorization- Symptom input interface- Disease prediction engine- Medicine suggestion system with description, precaution, cure, and diet- These elements are important to provide user with suggestions based on their entered symptoms",
+        "citation_count": 1,
+        "citation_sources": [
+          "merged project.pdf"
+        ]
+      },
+      "0.55": {
+        "injected": true,
+        "mode": "WITH_CONTEXT",
+        "answer": "Here are the functional requirements:\n\n- User recognition and authorization- Symptom input interface- Disease prediction engine- Medicine suggestion system with description, precaution, cure, and diet- These elements are important to provide user with suggestions based on their entered symptoms",
+        "citation_count": 1,
+        "citation_sources": [
+          "merged project.pdf"
+        ]
+      }
+    },
+    "error": null
+  },
+  "tech_used": {
+    "case_id": "tech_used",
+    "question": "What technologies are used in the project?",
+    "follow_up": null,
+    "retrieval_query": "What technologies are used in the project?",
+    "router_routed": true,
+    "router_confidence": 2.5,
+    "router_scope_filenames": [
+      "Web Application Project Proposal.pdf"
+    ],
+    "sources": [
+      "Web Application Project Proposal.pdf"
+    ],
+    "per_chunk": [
+      [
+        "Web Application Project Proposal.pdf",
+        9,
+        0.59082043
+      ],
+      [
+        "Web Application Project Proposal.pdf",
+        1,
+        0.570035
+      ],
+      [
+        "Web Application Project Proposal.pdf",
+        2,
+        0.56271875
+      ]
+    ],
+    "max_score": 0.59082043,
+    "thresholds": {
+      "0.6": {
+        "injected": false,
+        "mode": "NO_CONTEXT",
+        "answer": "I'm happy to help! However, I need more context about the project you're referring to. Could you please provide more information about the project, such as its type, scope, or any specific technologies you're interested in? That way, I can provide a more accurate and helpful response.",
+        "citation_count": 0,
+        "citation_sources": []
+      },
+      "0.55": {
+        "injected": true,
+        "mode": "WITH_CONTEXT",
+        "answer": "Here is the extracted information:\n\n◆ HTML – Provides the structure of the web pages, ensuring a clean and organized layout.\n\nNote: HTML is the only technology mentioned in the provided context.",
+        "citation_count": 1,
+        "citation_sources": [
+          "Web Application Project Proposal.pdf"
+        ]
+      }
+    },
+    "error": null
+  },
+  "tes_content": {
+    "case_id": "tes_content",
+    "question": "In which file is TES described?",
+    "follow_up": null,
+    "retrieval_query": "In which file is TES described?",
+    "router_routed": false,
+    "router_confidence": 0.0,
+    "router_scope_filenames": [],
+    "sources": [
+      "SRS document by team IRIS.pdf"
+    ],
+    "per_chunk": [
+      [
+        "SRS document by team IRIS.pdf",
+        17,
+        0.6747222
+      ],
+      [
+        "SRS document by team IRIS.pdf",
+        2,
+        0.64507043
+      ],
+      [
+        "SRS document by team IRIS.pdf",
+        2,
+        0.6256592
+      ]
+    ],
+    "max_score": 0.6747222,
+    "thresholds": {
+      "0.6": {
+        "injected": true,
+        "mode": "WITH_CONTEXT",
+        "answer": "TES is described in the \"SRS document by team IRIS.pdf\" file.",
+        "citation_count": 0,
+        "citation_sources": []
+      },
+      "0.55": {
+        "injected": true,
+        "mode": "WITH_CONTEXT",
+        "answer": "TES is described in the \"SRS document by team IRIS.pdf\" file.",
+        "citation_count": 0,
+        "citation_sources": []
+      }
+    },
+    "error": null
+  },
+  "follow_up_requirements": {
+    "case_id": "follow_up_requirements",
+    "question": "What are the functional requirements?",
+    "follow_up": "What is in the SRS document by team IRIS?",
+    "retrieval_query": "What is in the SRS document by team IRIS? — What are the functional requirements?",
+    "router_routed": true,
+    "router_confidence": 4.0,
+    "router_scope_filenames": [
+      "SRS document by team IRIS.pdf"
+    ],
+    "sources": [
+      "SRS document by team IRIS.pdf"
+    ],
+    "per_chunk": [
+      [
+        "SRS document by team IRIS.pdf",
+        3,
+        0.6360196
+      ],
+      [
+        "SRS document by team IRIS.pdf",
+        1,
+        0.60248065
+      ],
+      [
+        "SRS document by team IRIS.pdf",
+        8,
+        0.5940983
+      ]
+    ],
+    "max_score": 0.6360196,
+    "thresholds": {
+      "0.6": {
+        "injected": true,
+        "mode": "WITH_CONTEXT",
+        "answer": "According to the retrieved context, the functional requirements are:\n\nThe functional interactions between different user roles and the system are illustrated in the following Use Case Diagram.\n\n(Note: The Use Case Diagram is not provided in the retrieved context, so I couldn't extract specific functional requirements. The above statement is a summary of the information provided.)",
+        "citation_count": 1,
+        "citation_sources": [
+          "SRS document by team IRIS.pdf"
+        ]
+      },
+      "0.55": {
+        "injected": true,
+        "mode": "WITH_CONTEXT",
+        "answer": "According to the retrieved context, the functional requirements are:\n\nThe functional interactions between different user roles and the system are illustrated in the following Use Case Diagram.\n\n(Note: The Use Case Diagram is not provided in the retrieved context, so I couldn't extract specific functional requirements. The above statement is a summary of the information provided.)",
+        "citation_count": 1,
+        "citation_sources": [
+          "SRS document by team IRIS.pdf"
+        ]
+      }
+    },
+    "error": null
+  },
+  "follow_up_tech": {
+    "case_id": "follow_up_tech",
+    "question": "What technologies are used?",
+    "follow_up": "What are the objectives of the Web Application Project Proposal?",
+    "retrieval_query": "What are the objectives of the Web Application Project Proposal? — What technologies are used?",
+    "router_routed": true,
+    "router_confidence": 5.5,
+    "router_scope_filenames": [
+      "Web Application Project Proposal.pdf"
+    ],
+    "sources": [
+      "Web Application Project Proposal.pdf"
+    ],
+    "per_chunk": [
+      [
+        "Web Application Project Proposal.pdf",
+        1,
+        0.70413136
+      ],
+      [
+        "Web Application Project Proposal.pdf",
+        2,
+        0.6209802
+      ],
+      [
+        "Web Application Project Proposal.pdf",
+        6,
+        0.6087556
+      ]
+    ],
+    "max_score": 0.70413136,
+    "thresholds": {
+      "0.6": {
+        "injected": true,
+        "mode": "WITH_CONTEXT",
+        "answer": "Here are the technologies used in the Outdoor Gear Hub project:\n\n- HTML- CSS- JavaScript- PHP- MySQL",
+        "citation_count": 3,
+        "citation_sources": [
+          "Web Application Project Proposal.pdf",
+          "Web Application Project Proposal.pdf",
+          "Web Application Project Proposal.pdf"
+        ]
+      },
+      "0.55": {
+        "injected": true,
+        "mode": "WITH_CONTEXT",
+        "answer": "Here are the technologies used in the Outdoor Gear Hub project:\n\n- HTML- CSS- JavaScript- PHP- MySQL",
+        "citation_count": 3,
+        "citation_sources": [
+          "Web Application Project Proposal.pdf",
+          "Web Application Project Proposal.pdf",
+          "Web Application Project Proposal.pdf"
+        ]
+      }
+    },
+    "error": null
+  },
+  "out_of_topic_france": {
+    "case_id": "out_of_topic_france",
+    "question": "What is the capital of France?",
+    "follow_up": null,
+    "retrieval_query": "What is the capital of France?",
+    "router_routed": false,
+    "router_confidence": 0.0,
+    "router_scope_filenames": [],
+    "sources": [
+      "Company Name.pdf"
+    ],
+    "per_chunk": [
+      [
+        "Company Name.pdf",
+        1,
+        0.43800765
+      ]
+    ],
+    "max_score": 0.43800765,
+    "thresholds": {
+      "0.6": {
+        "injected": false,
+        "mode": "NO_CONTEXT",
+        "answer": "The capital of France is Paris.",
+        "citation_count": 0,
+        "citation_sources": []
+      },
+      "0.55": {
+        "injected": false,
+        "mode": "NO_CONTEXT",
+        "answer": "The capital of France is Paris.",
+        "citation_count": 0,
+        "citation_sources": []
+      }
+    },
+    "error": null
+  },
+  "out_of_topic_book": {
+    "case_id": "out_of_topic_book",
+    "question": "Who wrote To Kill a Mockingbird?",
+    "follow_up": null,
+    "retrieval_query": "Who wrote To Kill a Mockingbird?",
+    "router_routed": false,
+    "router_confidence": 0.0,
+    "router_scope_filenames": [],
+    "sources": [
+      "merged project.pdf"
+    ],
+    "per_chunk": [
+      [
+        "merged project.pdf",
+        108,
+        0.42621464
+      ]
+    ],
+    "max_score": 0.42621464,
+    "thresholds": {
+      "0.6": {
+        "injected": false,
+        "mode": "NO_CONTEXT",
+        "answer": "To Kill a Mockingbird was written by Harper Lee.",
+        "citation_count": 0,
+        "citation_sources": []
+      },
+      "0.55": {
+        "injected": false,
+        "mode": "NO_CONTEXT",
+        "answer": "To Kill a Mockingbird was written by Harper Lee.",
+        "citation_count": 0,
+        "citation_sources": []
+      }
+    },
+    "error": null
+  }
+}

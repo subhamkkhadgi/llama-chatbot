@@ -1,0 +1,23 @@
+# Environment
+.env
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.class
+
+# Testing / tooling
+.pytest_cache/
+.ruff_cache/
+
+# IDE
+.vscode/
+
+# Aider
+.aider/
+.aider.tags.cache.v4/
+
+# OS
+.DS_Store
+Thumbs.db
