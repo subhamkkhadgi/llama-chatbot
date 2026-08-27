@@ -8,8 +8,10 @@ The public API currently exposes:
 - ``BaseDocumentExtractor`` — abstract base class for document extractors.
 - ``PDFExtractor`` — extracts text from PDF files using pdfplumber.
 - ``TXTExtractor`` — extracts text from plain text files using UTF-8.
-- ``extract_document`` — factory function that selects the right extractor.
-- ``DocumentChunker`` — splits extracted text into overlapping chunks.
+- ``WebsiteExtractor`` — extracts text from a static web page using Trafilatura.
+- ``extract_document`` — factory function that selects the right file extractor.
+- ``extract_website`` — URL-only entry point for website extraction.
+- ``DocumentChunker`` — chunks extracted text into overlapping chunks.
 - ``DocumentIngestionService`` — orchestrates the full ingestion pipeline
   from file to vector storage.
 - ``DocumentManager`` — lists and deletes uploaded documents via the
@@ -18,7 +20,13 @@ The public API currently exposes:
 
 from .chunking import DocumentChunker
 from .document_manager import DocumentManager
-from .extractors import PDFExtractor, TXTExtractor, extract_document
+from .extractors import (
+    PDFExtractor,
+    TXTExtractor,
+    WebsiteExtractor,
+    extract_document,
+    extract_website,
+)
 from .ingestion_service import DocumentIngestionService
 from .models import Document, DocumentChunk
 
@@ -30,5 +38,7 @@ __all__ = [
     "DocumentManager",
     "PDFExtractor",
     "TXTExtractor",
+    "WebsiteExtractor",
     "extract_document",
+    "extract_website",
 ]

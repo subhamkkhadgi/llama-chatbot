@@ -142,6 +142,71 @@ def _render_document_upload() -> None:
             pass
 
 
+def _render_website_ingestion() -> None:
+    """Render the website URL ingestion section in the sidebar.
+
+    Accepts a single publicly accessible ``http://`` / ``https://`` URL and
+    ingests it through the same ``DocumentIngestionService`` as file uploads.
+    V1 scope: one static HTML page only — no crawling, sitemaps, or rendering.
+    """
+    st.sidebar.divider()
+    st.sidebar.subheader("Website URL")
+
+    url = st.sidebar.text_input(
+        "Enter a URL to ingest",
+        placeholder="https://example.com/article",
+        key="sidebar_website_url",
+    )
+
+    ingest_clicked = st.sidebar.button("Ingest URL", key="sidebar_ingest_url_btn")
+
+    if not url:
+        st.session_state.pop("_llama_ingested_url", None)
+        return
+
+    # ── Rerun guard ────────────────────────────────────────────────────────
+    # Prevent ingest_url() from being called repeatedly on Streamlit reruns
+    # for the same URL.
+    if ingest_clicked and st.session_state.get("_llama_ingested_url") == url:
+        return
+
+    if not ingest_clicked:
+        return
+
+    service = _get_ingestion_service()
+    if service is None:
+        st.sidebar.error(
+            "Ingestion service is unavailable. Check the logs for details."
+        )
+        return
+
+    try:
+        with st.sidebar.status("Ingesting website...", expanded=False) as status:
+            status.write(f"Processing **{url}**...")
+            document_id = service.ingest_url(url)
+
+        st.sidebar.success(
+            f"Document ingested successfully.\n\n"
+            f"**URL:** {url}\n"
+            f"**Document ID:** `{document_id}`"
+        )
+        logger.info("Ingested website '%s' (document_id=%s)", url, document_id)
+        # Record ingestion so the rerun guard blocks re-ingestion
+        st.session_state["_llama_ingested_url"] = url
+    except ChatbotError as exc:
+        safe = getattr(exc, "safe_message", str(exc))
+        st.sidebar.error(f"Ingestion failed: {safe}")
+        logger.error("Ingestion failed for URL '%s': %s", url, exc)
+    except Exception as exc:
+        st.sidebar.error(f"Unexpected error during ingestion: {exc}")
+        logger.error(
+            "Unexpected ingestion error for URL '%s': %s",
+            url,
+            exc,
+            exc_info=True,
+        )
+
+
 def _get_document_manager() -> DocumentManager | None:
     """Return the cached ``DocumentManager``, creating it once."""
     manager: DocumentManager | None = st.session_state.get(_DOCUMENT_MANAGER_KEY)
@@ -224,6 +289,7 @@ def main() -> None:
     # -- UI -----------------------------------------------------------------
     render_sidebar()
     _render_document_upload()
+    _render_website_ingestion()
     _render_document_management()
     render_chat_interface()
 

@@ -73,6 +73,16 @@ _RETRIEVAL_JOIN: str = " — "
 #: to recover the original question so the previous context is never polluted.
 _RAG_QUESTION_MARKER: str = "\n\nQuestion:\n"
 
+#: Referential pronouns that signal a question is a genuine follow-up to the
+#: previous turn (e.g. "it", "its", "they").  Their presence means the
+#: question depends on prior context even when its topical-word count is low.
+_REFERENTIAL_PRONOUNS: frozenset[str] = frozenset(
+    {
+        "it", "its", "itself", "they", "them", "their", "theirs", "themselves",
+        "him", "his", "her", "hers", "whose",
+    }
+)
+
 
 def build_retrieval_query(
     content: str,
@@ -117,6 +127,14 @@ def build_retrieval_query(
         # The current question already carries its own topic information;
         # do not inject context (keeps explicit / independent questions
         # byte-for-byte unchanged).
+        return content
+
+    # The current question lacks enough topical words to be self-contained.
+    # Before treating it as a follow-up, check whether it introduces a new
+    # topic (different from the previous question).  If there is no topical
+    # word overlap and no referential pronoun, it is a standalone question
+    # that should NOT inherit the previous document scope.
+    if _is_topic_distinct(current, previous_question):
         return content
 
     # The current question is generic / referential and a prior user
@@ -203,8 +221,52 @@ def _is_self_contained(content: str) -> bool:
     if not content:
         return True
     tokens = _TOKEN_RE.findall(content.strip().lower())
-    topic_words = [t for t in tokens if t not in _GENERIC_WORDS]
+    # Referential pronouns ("it", "its", "they", ...) carry no topical signal —
+    # they only point back at the prior context.  Counting them as topic words
+    # made questions like "What are the technologies mentioned in it?" look
+    # self-contained and wrongly bypass follow-up contextualisation.
+    topic_words = [
+        t for t in tokens
+        if t not in _GENERIC_WORDS and t not in _REFERENTIAL_PRONOUNS
+    ]
     return len(topic_words) >= _MIN_TOPIC_WORDS
+
+
+def _is_topic_distinct(current: str, previous_question: str) -> bool:
+    """Return True when *current* introduces a genuinely new topic.
+
+    A short question that lacks enough topical words to be
+    self-contained may still be either a referential follow-up or a new
+    standalone question.  This helper distinguishes the two:
+
+    - If *current* shares at least one topical word with *previous_question*,
+      it is treated as related (not distinct).
+    - If *current* contains a referential pronoun (``it``, ``its``, ``they``,
+      …), it is treated as referential (not distinct).
+    - Otherwise the question is considered topic-distinct and therefore
+      standalone — it should **not** inherit the previous document scope.
+
+    Parameters
+    ----------
+    current:
+        The candidate question text (already stripped / validated by caller).
+    previous_question:
+        The most-recent previous user question text.
+
+    Returns
+    -------
+    bool
+        ``True`` when *current* is a new, standalone topic that should bypass
+        follow-up contextualization.
+    """
+    current_tokens = _TOKEN_RE.findall(current.strip().lower())
+    if not current_tokens:
+        return False
+    current_topical = {t for t in current_tokens if t not in _GENERIC_WORDS}
+    prev_tokens = set(_TOKEN_RE.findall(previous_question.lower()))
+    has_overlap = bool(current_topical & prev_tokens)
+    has_pronoun = bool(set(current_tokens) & _REFERENTIAL_PRONOUNS)
+    return not has_overlap and not has_pronoun
 
 
 class ChatService:

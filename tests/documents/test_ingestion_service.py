@@ -191,6 +191,103 @@ class TestErrorHandling:
 
 
 # ---------------------------------------------------------------------------
+# Test website URL ingestion
+# ---------------------------------------------------------------------------
+class TestURLIngestion:
+    @patch("src.documents.extractors.extract_website")
+    def test_ingest_url_returns_document_id(
+        self,
+        mock_extract: MagicMock,
+        service: DocumentIngestionService,
+        mock_embedding_provider: MagicMock,
+        mock_vector_store: MagicMock,
+    ) -> None:
+        """ingest_url should extract a URL, embed chunks, and store vectors."""
+        mock_extract.return_value = "Hello from the web.\n\nSecond paragraph."
+
+        doc_id = service.ingest_url("https://example.com/article")
+
+        assert doc_id, "Expected a non-empty document_id"
+        mock_extract.assert_called_once_with("https://example.com/article")
+        mock_embedding_provider.embed_batch.assert_called_once()
+        mock_vector_store.upsert.assert_called_once()
+
+    @patch("src.documents.extractors.extract_website")
+    def test_ingest_url_preserves_url_in_payload(
+        self,
+        mock_extract: MagicMock,
+        service: DocumentIngestionService,
+        mock_vector_store: MagicMock,
+    ) -> None:
+        """The URL should be preserved as the source (filename) in payloads."""
+        mock_extract.return_value = "A single paragraph of website content."
+
+        url = "https://example.com/report"
+        service.ingest_url(url)
+
+        mock_vector_store.upsert.assert_called_once()
+        _, payloads = mock_vector_store.upsert.call_args[0]
+        assert payloads, "Expected at least one chunk payload"
+        for payload in payloads:
+            assert payload["filename"] == url
+            assert "text" in payload
+            assert "document_id" in payload
+            assert "chunk_index" in payload
+
+    @patch("src.documents.extractors.extract_website")
+    def test_ingest_url_extraction_failure_propagates(
+        self,
+        mock_extract: MagicMock,
+        service: DocumentIngestionService,
+        mock_vector_store: MagicMock,
+        mock_embedding_provider: MagicMock,
+    ) -> None:
+        """A failed website extraction should raise and never reach the store."""
+        mock_extract.side_effect = ConfigurationError("No extractable text content.")
+
+        with pytest.raises(ConfigurationError):
+            service.ingest_url("https://example.com/blank")
+
+        mock_embedding_provider.embed_batch.assert_not_called()
+        mock_vector_store.upsert.assert_not_called()
+
+    @patch("src.documents.extractors.extract_website")
+    def test_ingest_url_uses_shared_pipeline_like_file(
+        self,
+        mock_extract: MagicMock,
+        service: DocumentIngestionService,
+        mock_vector_store: MagicMock,
+        tmp_path: Path,
+    ) -> None:
+        """URL ingestion should produce the same payload shape as file ingestion."""
+        # ---- File ingestion (existing path) ----
+        file_path = tmp_path / "doc.txt"
+        file_path.write_text("Hello world.\n\nSecond paragraph.", encoding="utf-8")
+        service.ingest_file(str(file_path))
+        file_payloads = mock_vector_store.upsert.call_args[0][1]
+
+        # ---- URL ingestion (new path) ----
+        mock_extract.return_value = "Hello world.\n\nSecond paragraph."
+        service.ingest_url("https://example.com/doc")
+        url_payloads = mock_vector_store.upsert.call_args[0][1]
+
+        # Both flows must share the same required payload keys.
+        file_keys = set(file_payloads[0].keys())
+        url_keys = set(url_payloads[0].keys())
+        required = {
+            "document_id",
+            "filename",
+            "chunk_index",
+            "chunk_count",
+            "text",
+            "created_at",
+        }
+        assert required.issubset(file_keys)
+        assert url_keys == file_keys
+        assert url_payloads[0]["filename"] == "https://example.com/doc"
+
+
+# ---------------------------------------------------------------------------
 # Test constructor defaults
 # ---------------------------------------------------------------------------
 class TestConstructorDefaults:

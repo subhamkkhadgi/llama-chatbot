@@ -174,6 +174,67 @@ class DocumentIngestionService:
         filename = original_filename if original_filename is not None else path.name
         document = Document(filename=filename, content=content)
 
+        return self._ingest_document(document)
+
+    def ingest_url(self, url: str) -> str:
+        """Ingest a static web page into the vector store.
+
+        Fetches and extracts text from *url* via the website extractor, then
+        reuses the exact same ``Document`` -> chunk -> embed -> Qdrant pipeline
+        as :meth:`ingest_file`.
+
+        Parameters
+        ----------
+        url:
+            A publicly accessible ``http://`` or ``https://`` URL.
+
+        Returns
+        -------
+        str
+            The ``document_id`` assigned to the ingested document.
+
+        Raises
+        ------
+        ConfigurationError
+            If the URL is invalid/unsupported, Trafilatura is unavailable, the
+            page yields no text, or the document is empty.
+        ProviderConnectionError
+            If the URL cannot be fetched.
+        ProviderResponseError
+            If the embedding provider or vector store returns an unexpected
+            response.
+        """
+        from src.documents.extractors import extract_website
+
+        logger.info("Ingesting website: %s", url)
+        content = extract_website(url)
+        # The URL is preserved verbatim as the document filename (source
+        # identifier) for V1. No Document model change is required.
+        document = Document(filename=url, content=content)
+        return self._ingest_document(document)
+
+    # ------------------------------------------------------------------
+    # Shared pipeline (used by both ingest_file and ingest_url)
+    # ------------------------------------------------------------------
+    def _ingest_document(self, document: Document) -> str:
+        """Run the shared chunk -> embed -> Qdrant pipeline for a ``Document``.
+
+        This is the common tail of :meth:`ingest_file` and :meth:`ingest_url`.
+        Any source that can produce a ``Document`` (file or URL) reuses this
+        pipeline unchanged.
+
+        Returns
+        -------
+        str
+            The ``document_id`` assigned to the ingested document.
+
+        Raises
+        ------
+        ConfigurationError
+            If the document content is empty or chunking produces zero chunks.
+        ProviderResponseError
+            If the embedding provider returns a malformed response.
+        """
         if not document.content.strip():
             raise ConfigurationError(
                 f"Document '{document.filename}' contains no extractable content."

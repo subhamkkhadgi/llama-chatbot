@@ -1118,6 +1118,55 @@ class TestBuildRetrievalQuery:
         question = "What is the customer service contact information?"
         assert build_retrieval_query(question, conv) == question
 
+    def test_short_standalone_question_not_combined_with_prior_doc(self) -> None:
+        """A short standalone question with a new topic is NOT contextualized.
+
+        Regression: "What is RAG?" after "Tell me about the SRS document by
+        team IRIS" was incorrectly combined, causing DocumentRouter to scope
+        retrieval to the SRS PDF.  The question introduces a completely new
+        topic ("RAG") with no topical-word overlap and no referential pronoun.
+        """
+        conv = _conv_with_prior_user("Tell me about the SRS document by team IRIS?")
+        question = "What is RAG?"
+        result = build_retrieval_query(question, conv)
+        assert result == "What is RAG?"
+
+    def test_generic_followup_still_contextualized(self) -> None:
+        """Related short queries (shared topic words) remain follow-ups."""
+        conv = _conv_with_prior_user(
+            "What technologies are used in Outdoor Gear Hub?"
+        )
+        query = build_retrieval_query("technologies used", conv)
+        assert "Outdoor Gear Hub" in query
+        assert "technologies used" in query
+
+    def test_pronominal_followup_still_contextualized(self) -> None:
+        """A question with a referential pronoun is still a follow-up."""
+        conv = _conv_with_prior_user("What is the capital of France?")
+        query = build_retrieval_query("what is its population?", conv)
+        assert "capital of France" in query
+        assert "population" in query
+
+    def test_pronominal_swing_token_not_self_contained(self) -> None:
+        """A referential pronoun that would otherwise reach the topic threshold
+        must NOT count as a topical word.
+
+        Regression: "What are the technologies mentioned in it?" has three
+        non-generic tokens (technologies, mentioned, it).  Without excluding
+        "it" the question is wrongly treated as self-contained and bypasses
+        follow-up contextualization.  With pronoun exclusion it stays a genuine
+        follow-up anchored to the previous user question.
+        """
+        conv = _conv_with_prior_user("What technologies are used?")
+        question = "What are the technologies mentioned in it?"
+        query = build_retrieval_query(question, conv)
+        # The previous question supplies the topic context.
+        assert "What technologies are used?" in query
+        # The current question is preserved verbatim within the query.
+        assert "technologies mentioned in it?" in query
+        # The raw question must NOT be returned unchanged (it was contextualized).
+        assert query != question
+
     def test_build_query_never_modifies_conversation(self) -> None:
         """build_retrieval_query never mutates the conversation."""
         conv = _conv_with_prior_user(

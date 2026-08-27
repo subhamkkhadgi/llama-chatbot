@@ -34,6 +34,12 @@ pydantic-settings>=2.0.0,<3.0.0
 # (pulls in torch / transformers automatically)
 # sentence-transformers>=2.7,<4.0
 
+# ── Optional: website URL ingestion ─────────────────────────────────────────
+# Used for extracting plain text from static HTML pages.  Imported lazily by
+# the WebsiteExtractor, so the base application runs without it.  Pulls in
+# requests / lxml automatically.
+trafilatura>=2.0,<3.0
+
 # ── Development ──────────────────────────────────────────────────────────────
 
 # Testing framework
