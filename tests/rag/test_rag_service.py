@@ -543,6 +543,41 @@ class TestRouterIntegration:
             ),
         )
 
+    def test_url_doc_present_query_routes_scope_to_srs(
+        self,
+        mock_retriever: MagicMock,
+        mock_context_builder: MagicMock,
+    ) -> None:
+        """With a recently-ingested URL doc listed first, a query mentioning the
+        SRS document must scope retrieval to the SRS document (not the URL doc).
+
+        Regression: the URL doc's normalized tokens (e.g. ``en`` from
+        ``en.wikipedia.org``) must not be substring-matched against ordinary
+        query words like ``mentioned``/``document``, which previously created a
+        false routing tie that the first-listed URL doc won.
+        """
+        url_filename = "https://en.wikipedia.org/wiki/Retrieval-augmented_generation"
+        manager = create_autospec(DocumentManager, instance=True)
+        manager.list_documents.return_value = [
+            {"document_id": "doc-web", "filename": url_filename},
+            {"document_id": "doc-srs", "filename": "SRS document by team IRIS.pdf"},
+        ]
+
+        rag_service = self._make_rag_service(
+            mock_retriever, mock_context_builder, manager
+        )
+
+        rag_service.query("What technologies are mentioned in the SRS document?")
+
+        mock_retriever.retrieve.assert_called_once_with(
+            "What technologies are mentioned in the SRS document?",
+            limit=None,
+            scope=DocumentScope(
+                document_ids=["doc-srs"],
+                filenames=["SRS document by team IRIS.pdf"],
+            ),
+        )
+
     def test_no_strong_match_keeps_unscoped_retrieval(
         self,
         mock_retriever: MagicMock,

@@ -160,11 +160,16 @@ class DocumentRouter:
             score += 3.0
 
         # 3. Significant filename tokens appearing in the query.
+        #    Tokens must match complete query *words* (not arbitrary
+        #    substrings).  This prevents short URL tokens (e.g. "en" inside
+        #    "en.wikipedia.org") from creating accidental routing points inside
+        #    ordinary words such as "mentioned" or "document".
+        query_words = set(normalized_query.split())
         tokens = self._filename_tokens(normalized_filename)
         for token in tokens:
             if token in _COMMON_STOPWORDS:
                 continue
-            if token in normalized_query:
+            if token in query_words:
                 score += 1.0
 
         # 4. Alias rules (cv/resume, proposal, report).

@@ -305,3 +305,73 @@ class TestFilenameNormalization:
         assert result.routed is True
         assert result.confidence == pytest.approx(2.0)
 
+
+
+# ---------------------------------------------------------------------------
+# 19. URL-filename token matching (word-boundary, not substring)
+# ---------------------------------------------------------------------------
+class TestURLFilenameMatching:
+    """URL tokens must match complete query words, never substrings.
+
+    Website ingestion stores the URL verbatim as the document filename, so it
+    normalizes to tokens like {'https', 'en', 'wikipedia', 'org', 'wiki',
+    ...}.  A substring test would match the short token 'en' inside ordinary
+    words such as 'mentioned' or 'document', creating a false routing point
+    that can tie -- and then win only by document ordering.
+    """
+
+    _WEB = "https://en.wikipedia.org/wiki/Retrieval-augmented_generation"
+    _SRS = "SRS document by team IRIS.pdf"
+
+    def _docs_web_first(self) -> list[dict[str, object]]:
+        # Mimic DocumentManager ordering (created_at desc): the website was
+        # ingested most recently, so it appears first in the router's list.
+        return [
+            {"document_id": "doc-web", "filename": self._WEB},
+            {"document_id": "doc-srs", "filename": self._SRS},
+        ]
+
+    def test_srs_wins_over_url_when_web_doc_is_first(self) -> None:
+        """Query 2: SRS doc scores 1.0; the URL doc must NOT tie via 'en'."""
+        r = DocumentRouter(documents=self._docs_web_first())
+        result = r.route("What technologies are mentioned in the SRS document?")
+        assert result.routed is True
+        assert result.confidence == pytest.approx(1.0)
+        assert result.scope.document_ids == ["doc-srs"]
+        assert result.scope.filenames == [self._SRS]
+
+    def test_url_substring_tokens_do_not_score(self) -> None:
+        """URL tokens must not match when only present as substrings."""
+
+        def _score(query: str, filename: str) -> float:
+            r = DocumentRouter()
+            normalized_query = r._normalize(query)
+            return r._score_document(normalized_query, filename)
+
+        # 'en' sits inside 'den'/'mentioned'; 'wiki' is not a whole query word;
+        # neither should award any routing point.
+        assert _score("cooking techniques are mentioned here", self._WEB) == 0.0
+        assert _score("what is document review", self._WEB) == 0.0
+        assert _score("how do they manage content", self._WEB) == 0.0
+
+    def test_url_word_boundary_matches_still_work(self) -> None:
+        """Literal whole-word URL tokens must still award routing points."""
+
+        def _score(query: str, filename: str) -> float:
+            r = DocumentRouter()
+            normalized_query = r._normalize(query)
+            return r._score_document(normalized_query, filename)
+
+        # 'retrieval', 'augmented' and 'generation' are whole query words -> +3.0.
+        assert _score("retrieval augmented generation overview", self._WEB) == 3.0
+        # 'wiki' and 'wikipedia' as whole words.
+        assert _score("read the wiki article", self._WEB) == 1.0
+        assert _score("wikipedia reference", self._WEB) == 1.0
+
+    def test_whole_word_url_tokens_route_to_web_doc(self) -> None:
+        """A query genuinely about RAG routes to the website document."""
+        r = DocumentRouter(documents=self._docs_web_first())
+        result = r.route("retrieval augmented generation definition")
+        assert result.routed is True
+        assert result.scope.document_ids == ["doc-web"]
+
